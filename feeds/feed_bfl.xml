@@ -8,7 +8,29 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 23 Nov 2026 01:53:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:30:11 +0000</lastBuildDate>
+    <item>
+      <title>Introducing FLUX 3.1 Image</title>
+      <link>https://bfl.ai/blog/flux-3-1</link>
+      <description>FLUX 3.1 Image is the fastest frontier image model in the world.</description>
+      <guid isPermaLink="false">https://bfl.ai/blog/flux-3-1</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="/blog/flux-3-1/hero-collage.webp" medium="image"/>
+        <media:thumbnail url="/blog/flux-3-1/hero-collage.webp"/>
+      </media:group>
+    </item>
+    <item>
+      <title>How FLUX holds a garment's detail: announcing TEXTUR 1 with Graswald AI</title>
+      <link>https://bfl.ai/blog/textur1-graswald</link>
+      <description>TEXTUR 1 is Graswald AI's product for on-model fashion imagery, powered by FLUX 3 Image. </description>
+      <guid isPermaLink="false">https://bfl.ai/blog/textur1-graswald</guid>
+      <pubDate>Wed, 02 Dec 2026 11:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://cdn.sanity.io/images/2gpum2i6/production/190c1527def0addc75ed641b3afbdc09c741d529-1369x900.png" medium="image"/>
+        <media:thumbnail url="https://cdn.sanity.io/images/2gpum2i6/production/190c1527def0addc75ed641b3afbdc09c741d529-1369x900.png"/>
+      </media:group>
+    </item>
     <item>
       <title>FLUX 3 Image Klein</title>
       <link>https://bfl.ai/blog/flux-3-image-klein</link>
