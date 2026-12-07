@@ -8,7 +8,95 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:30:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 18:45:09 +0000</lastBuildDate>
+    <item>
+      <title>OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task</title>
+      <link>https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</link>
+      <description>OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task</description>
+      <guid isPermaLink="false">https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&amp;auto=format" medium="image"/>
+        <media:thumbnail url="https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&amp;auto=format"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Evaluating a Beam 2.0 Pre-RL Checkpoint</title>
+      <link>https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint</link>
+      <description>Evaluating a Beam 2.0 Pre-RL Checkpoint</description>
+      <guid isPermaLink="false">https://artificialanalysis.ai/articles/beam-2-0-pre-rl-checkpoint</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://cdn.sanity.io/images/6vfeftx9/articles/f01b91c93f2d0553a388c3a30dcd5f98a2d39d27-595x595.png?w=1200&amp;auto=format" medium="image"/>
+        <media:thumbnail url="https://cdn.sanity.io/images/6vfeftx9/articles/f01b91c93f2d0553a388c3a30dcd5f98a2d39d27-595x595.png?w=1200&amp;auto=format"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Can a model run a calendar consistently: Announcing AA-CalendarBench v0.1</title>
+      <link>https://artificialanalysis.ai/articles/aa-calendarbench</link>
+      <description>Can a model run a calendar consistently: Announcing AA-CalendarBench v0.1</description>
+      <guid isPermaLink="false">https://artificialanalysis.ai/articles/aa-calendarbench</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://artificialanalysiscdn.com/article-assets/2026/calendarbench.png" medium="image"/>
+        <media:thumbnail url="https://artificialanalysiscdn.com/article-assets/2026/calendarbench.png"/>
+      </media:group>
+    </item>
+    <item>
+      <title>The Artificial Analysis Diarization Index: ranking Speech to Text APIs on who said each word</title>
+      <link>https://artificialanalysis.ai/articles/artificial-analysis-diarization-index</link>
+      <description>The Artificial Analysis Diarization Index: ranking Speech to Text APIs on who said each word</description>
+      <guid isPermaLink="false">https://artificialanalysis.ai/articles/artificial-analysis-diarization-index</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://cdn.sanity.io/images/6vfeftx9/articles/56a22bae235e12585977e4a4471aa838fd1a62e5-2048x2048.jpg?w=1200&amp;auto=format" medium="image"/>
+        <media:thumbnail url="https://cdn.sanity.io/images/6vfeftx9/articles/56a22bae235e12585977e4a4471aa838fd1a62e5-2048x2048.jpg?w=1200&amp;auto=format"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Nanbeige4.3-3B is the highest scoring open weights model under 20B total parameters</title>
+      <link>https://artificialanalysis.ai/articles/nanbeige4-3-3b-is-the-highest-scoring-open-weights-model-under-20b-total-parameters</link>
+      <description>Nanbeige4.3-3B is the highest scoring open weights model under 20B total parameters</description>
+      <guid isPermaLink="false">https://artificialanalysis.ai/articles/nanbeige4-3-3b-is-the-highest-scoring-open-weights-model-under-20b-total-parameters</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://cdn.sanity.io/images/6vfeftx9/articles/45b316ff1393b298fdb13c301ac67a9959086d24-1000x1000.png?w=1200&amp;auto=format" medium="image"/>
+        <media:thumbnail url="https://cdn.sanity.io/images/6vfeftx9/articles/45b316ff1393b298fdb13c301ac67a9959086d24-1000x1000.png?w=1200&amp;auto=format"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Browser-based office work for AI agents is solved</title>
+      <link>https://artificialanalysis.ai/articles/ai-agents-office-work-browser</link>
+      <description>Browser-based office work for AI agents is solved</description>
+      <guid isPermaLink="false">https://artificialanalysis.ai/articles/ai-agents-office-work-browser</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://artificialanalysiscdn.com/article-assets/2026/ai-agents-office-work-browser-v2.jpg" medium="image"/>
+        <media:thumbnail url="https://artificialanalysiscdn.com/article-assets/2026/ai-agents-office-work-browser-v2.jpg"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Meta's Muse Ember 1.1 scores 41 on the Intelligence Index, up 5 points at about 1.75x lower Cost per Task</title>
+      <link>https://artificialanalysis.ai/articles/muse-ember-1-1</link>
+      <description>Meta's Muse Ember 1.1 scores 41 on the Intelligence Index, up 5 points at about 1.75x lower Cost per Task</description>
+      <guid isPermaLink="false">https://artificialanalysis.ai/articles/muse-ember-1-1</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://cdn.sanity.io/images/6vfeftx9/articles/8bf9ef104a46ee468df147b317b47e4c59e879c1-1440x1440.png?w=1200&amp;auto=format" medium="image"/>
+        <media:thumbnail url="https://cdn.sanity.io/images/6vfeftx9/articles/8bf9ef104a46ee468df147b317b47e4c59e879c1-1440x1440.png?w=1200&amp;auto=format"/>
+      </media:group>
+    </item>
+    <item>
+      <title>SubQ Snap 1.3 scores 77 on the Decision Index v2.1</title>
+      <link>https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1</link>
+      <description>SubQ Snap 1.3 scores 77 on the Decision Index v2.1</description>
+      <guid isPermaLink="false">https://artificialanalysis.ai/articles/snap-1-3-scores-77-on-the-decision-index-v2-1</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://cdn.sanity.io/images/6vfeftx9/articles/81cbe45b2b62001c9aba7e7e7011ee90c5282351-2048x2048.jpg?w=1200&amp;auto=format" medium="image"/>
+        <media:thumbnail url="https://cdn.sanity.io/images/6vfeftx9/articles/81cbe45b2b62001c9aba7e7e7011ee90c5282351-2048x2048.jpg?w=1200&amp;auto=format"/>
+      </media:group>
+    </item>
     <item>
       <title>MiniCPM5-15B-A2.5B is the highest-scoring open weights model under 4B active parameters</title>
       <link>https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters</link>
@@ -51,94 +139,6 @@
       <media:group>
         <media:content url="https://cdn.sanity.io/images/6vfeftx9/articles/b102918995fd675d46266e17a99a93db6d871121-680x357.png?rect=161,0,357,357&amp;w=1200&amp;auto=format" medium="image"/>
         <media:thumbnail url="https://cdn.sanity.io/images/6vfeftx9/articles/b102918995fd675d46266e17a99a93db6d871121-680x357.png?rect=161,0,357,357&amp;w=1200&amp;auto=format"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Google continues to accelerate its release cadence with Gemini 4 Neon</title>
-      <link>https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain</link>
-      <description>Google continues to accelerate its release cadence with Gemini 4 Neon</description>
-      <guid isPermaLink="false">https://artificialanalysis.ai/articles/gemini-4-neon-intelligence-gain</guid>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://cdn.sanity.io/images/6vfeftx9/articles/ecbfb9b3786a82eaeb8f03824f74cc9a5d7c1f38-1254x1254.png?w=1200&amp;auto=format" medium="image"/>
-        <media:thumbnail url="https://cdn.sanity.io/images/6vfeftx9/articles/ecbfb9b3786a82eaeb8f03824f74cc9a5d7c1f38-1254x1254.png?w=1200&amp;auto=format"/>
-      </media:group>
-    </item>
-    <item>
-      <title>OpenAI has the #2 model in the Intelligence Index with the release of GPT-6.2 Astra and GPT-6.2 Sol</title>
-      <link>https://artificialanalysis.ai/articles/openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6-2-astra-and-gpt-6-2-sol</link>
-      <description>OpenAI has the #2 model in the Intelligence Index with the release of GPT-6.2 Astra and GPT-6.2 Sol</description>
-      <guid isPermaLink="false">https://artificialanalysis.ai/articles/openai-has-the-2-model-in-the-intelligence-index-with-the-release-of-gpt-6-2-astra-and-gpt-6-2-sol</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://cdn.sanity.io/images/6vfeftx9/articles/a972a1fe0ca8149e1d20ca0e3d1d311965e37359-1024x1024.webp?w=1200&amp;auto=format" medium="image"/>
-        <media:thumbnail url="https://cdn.sanity.io/images/6vfeftx9/articles/a972a1fe0ca8149e1d20ca0e3d1d311965e37359-1024x1024.webp?w=1200&amp;auto=format"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Multimodal Knowledge Agent (MKA) benchmark: testing knowledge work capabilities with complex visual files</title>
-      <link>https://artificialanalysis.ai/articles/google-deepmind-multimodal-knowledge-agent</link>
-      <description>Multimodal Knowledge Agent (MKA) benchmark: testing knowledge work capabilities with complex visual files</description>
-      <guid isPermaLink="false">https://artificialanalysis.ai/articles/google-deepmind-multimodal-knowledge-agent</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://cdn.sanity.io/images/6vfeftx9/articles/91515f53304078f40abd9810ef52389252f8baa3-1254x1254.png?w=1200&amp;auto=format" medium="image"/>
-        <media:thumbnail url="https://cdn.sanity.io/images/6vfeftx9/articles/91515f53304078f40abd9810ef52389252f8baa3-1254x1254.png?w=1200&amp;auto=format"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Meta's Muse Ember is the cheapest model scoring 36 on the Intelligence Index</title>
-      <link>https://artificialanalysis.ai/articles/meta-s-muse-ember-is-the-cheapest-model-scoring-36-on-the-intelligence-index</link>
-      <description>Meta's Muse Ember is the cheapest model scoring 36 on the Intelligence Index</description>
-      <guid isPermaLink="false">https://artificialanalysis.ai/articles/meta-s-muse-ember-is-the-cheapest-model-scoring-36-on-the-intelligence-index</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://cdn.sanity.io/images/6vfeftx9/articles/53d70582909375fd507f1e6afbe3764b4b04ff62-2160x2160.png?w=1200&amp;auto=format" medium="image"/>
-        <media:thumbnail url="https://cdn.sanity.io/images/6vfeftx9/articles/53d70582909375fd507f1e6afbe3764b4b04ff62-2160x2160.png?w=1200&amp;auto=format"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Endpoint Accuracy Index v1.1: Tighter long context intervals and expanded model coverage</title>
-      <link>https://artificialanalysis.ai/articles/endpoint-accuracy-index-v1-1</link>
-      <description>Endpoint Accuracy Index v1.1: Tighter long context intervals and expanded model coverage</description>
-      <guid isPermaLink="false">https://artificialanalysis.ai/articles/endpoint-accuracy-index-v1-1</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://cdn.sanity.io/images/6vfeftx9/articles/aba1563e04059d3d4b0a1766ca877c70af4130bc-1254x1254.png?w=1200&amp;auto=format" medium="image"/>
-        <media:thumbnail url="https://cdn.sanity.io/images/6vfeftx9/articles/aba1563e04059d3d4b0a1766ca877c70af4130bc-1254x1254.png?w=1200&amp;auto=format"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Introducing the Artificial Analysis Decision Index v2</title>
-      <link>https://artificialanalysis.ai/articles/decision-index-v2</link>
-      <description>Introducing the Artificial Analysis Decision Index v2</description>
-      <guid isPermaLink="false">https://artificialanalysis.ai/articles/decision-index-v2</guid>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://cdn.sanity.io/images/6vfeftx9/articles/00f2d39e63f8f23078030b7c8faf566f995067b0-1200x1200.jpg?w=1200&amp;auto=format" medium="image"/>
-        <media:thumbnail url="https://cdn.sanity.io/images/6vfeftx9/articles/00f2d39e63f8f23078030b7c8faf566f995067b0-1200x1200.jpg?w=1200&amp;auto=format"/>
-      </media:group>
-    </item>
-    <item>
-      <title>VIALS-AA: different paths to scientific image reasoning</title>
-      <link>https://artificialanalysis.ai/articles/vials-aa</link>
-      <description>VIALS-AA: different paths to scientific image reasoning</description>
-      <guid isPermaLink="false">https://artificialanalysis.ai/articles/vials-aa</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://artificialanalysiscdn.com/article-assets/2026/vials-aa.jpg" medium="image"/>
-        <media:thumbnail url="https://artificialanalysiscdn.com/article-assets/2026/vials-aa.jpg"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Thinking Machines Inkling 2 Small: the highest scoring open weights model outside of China pending weights release</title>
-      <link>https://artificialanalysis.ai/articles/thinking-machines-releases-inkling-2-small-highest-scoring-open-weights-model-outside-of-chinia-upon-weights-release-it</link>
-      <description>Thinking Machines Inkling 2 Small: the highest scoring open weights model outside of China pending weights release</description>
-      <guid isPermaLink="false">https://artificialanalysis.ai/articles/thinking-machines-releases-inkling-2-small-highest-scoring-open-weights-model-outside-of-chinia-upon-weights-release-it</guid>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://cdn.sanity.io/images/6vfeftx9/articles/2958253cb80c532d774dfbc286ec21794c55525d-1440x1440.png?w=1200&amp;auto=format" medium="image"/>
-        <media:thumbnail url="https://cdn.sanity.io/images/6vfeftx9/articles/2958253cb80c532d774dfbc286ec21794c55525d-1440x1440.png?w=1200&amp;auto=format"/>
       </media:group>
     </item>
   </channel>

@@ -8,7 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:30:15 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 18:45:13 +0000</lastBuildDate>
+    <item>
+      <title>Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation</title>
+      <link>https://qwen.ai/blog?id=qwen-svg</link>
+      <description>A central challenge in multimodal intelligence is semantic alignment across modalities. Language conveys explicit meaning through symbols, vision records changes in space and time as pixels, and audio captures acoustic dynamics as waveforms. Visual and audio signals are typically mapped into latent spaces to extract meaning, but these representations often remain implicit and difficult to interpret.</description>
+      <guid isPermaLink="false">https://qwen.ai/blog?id=qwen-svg</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+      <media:group>
+        <media:content url="https://img.alicdn.com/imgextra/i2/O1CN018bZj8KtxGpH29R4a_!!6000000003577-2-tps-1060-636.png" medium="image"/>
+        <media:thumbnail url="https://img.alicdn.com/imgextra/i2/O1CN018bZj8KtxGpH29R4a_!!6000000003577-2-tps-1060-636.png"/>
+      </media:group>
+    </item>
     <item>
       <title>Qwen4-Max: Your New Teammate Has Arrived</title>
       <link>https://qwen.ai/blog?id=qwen4-max</link>

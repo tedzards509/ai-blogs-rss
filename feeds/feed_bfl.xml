@@ -8,7 +8,29 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:30:11 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 18:45:09 +0000</lastBuildDate>
+    <item>
+      <title>A note from the team: Black Forest Labs acquires mimic robotics</title>
+      <link>https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics</link>
+      <description>Black Forest Labs has acquired mimic robotics, the Zurich-based full-stack robot learning company, and we couldn't be happier to welcome an exceptional team as we extend our work into the physical world.</description>
+      <guid isPermaLink="false">https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://cdn.sanity.io/images/2gpum2i6/production/b8a70870eacfbf7dd3c89794440631ff0f215697-1522x1014.png" medium="image"/>
+        <media:thumbnail url="https://cdn.sanity.io/images/2gpum2i6/production/b8a70870eacfbf7dd3c89794440631ff0f215697-1522x1014.png"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Introducing FLUX 3.1 Video</title>
+      <link>https://bfl.ai/blog/flux-3-1-video</link>
+      <description>The #1-ranked and fastest model for high-quality reference-to-video.</description>
+      <guid isPermaLink="false">https://bfl.ai/blog/flux-3-1-video</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://cdn.sanity.io/images/2gpum2i6/production/e1fb7931efc1f69f0ba35a076a65dfbf2c37075f-2400x1260.webp" medium="image"/>
+        <media:thumbnail url="https://cdn.sanity.io/images/2gpum2i6/production/e1fb7931efc1f69f0ba35a076a65dfbf2c37075f-2400x1260.webp"/>
+      </media:group>
+    </item>
     <item>
       <title>Introducing FLUX 3.1 Image</title>
       <link>https://bfl.ai/blog/flux-3-1</link>

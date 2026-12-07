@@ -8,16 +8,27 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:30:17 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 18:45:16 +0000</lastBuildDate>
+    <item>
+      <title>MiniMax Open-Sources MFlashKV: Chinese-Made SSDs Cut KV Cache Costs by About 99%</title>
+      <link>https://www.minimax.io/blog/mflashkv-open</link>
+      <description>Today we’re open-sourcing MFlashKV, a high-performance infrastructure module that powers MiniMax M4, enabling accelerators to directly issue asynchronous reads and writes of KV cache blocks on remote</description>
+      <guid isPermaLink="false">https://www.minimax.io/blog/mflashkv-open</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:28 +0000</pubDate>
+      <media:group>
+        <media:content url="https://file.cdn.minimax.io/public/mflashkv-overview-1-1796705006025.png?x-oss-process=image/format,webp" medium="image"/>
+        <media:thumbnail url="https://file.cdn.minimax.io/public/mflashkv-overview-1-1796705006025.png?x-oss-process=image/format,webp"/>
+      </media:group>
+    </item>
     <item>
       <title>MiniMax Research: Finance Last Exam — Can Frontier AI Survive an MD’s Final Sign-Off?</title>
       <link>https://www.minimax.io/blog/finance-last-exam</link>
-      <description>Co-created with ~40 senior financial practitioners, Finance Last Exam (FLE) v1.0 evaluates 8 frontier models across 5 institutional verticals, 28 long-horizon workflows, 1,335 atomic checks, and 89 hard red-line gates.</description>
+      <description>Co-created with ~40 senior financial practitioners, Finance Last Exam (FLE) v1.0 evaluates 8 frontier models across 5 institutional verticals, 28 long-horizon workflows, 1,346 atomic checks (including 89 Managing Director [MD]-level hard red-line gates).</description>
       <guid isPermaLink="false">https://www.minimax.io/blog/finance-last-exam</guid>
-      <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <media:group>
-        <media:content url="https://file.cdn.minimax.io/public/fle-fig1_framework-1-1796443505053.png?x-oss-process=image/format,webp" medium="image"/>
-        <media:thumbnail url="https://file.cdn.minimax.io/public/fle-fig1_framework-1-1796443505053.png?x-oss-process=image/format,webp"/>
+        <media:content url="https://file.cdn.minimax.io/public/fle-fig1_framework-1-1796623509203.png?x-oss-process=image/format,webp" medium="image"/>
+        <media:thumbnail url="https://file.cdn.minimax.io/public/fle-fig1_framework-1-1796623509203.png?x-oss-process=image/format,webp"/>
       </media:group>
     </item>
     <item>

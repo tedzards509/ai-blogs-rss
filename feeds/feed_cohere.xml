@@ -8,7 +8,29 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:30:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 18:45:37 +0000</lastBuildDate>
+    <item>
+      <title>Introducing Transcribe 2 — the new frontier for open-weight speech recognition</title>
+      <link>https://cohere.com/blog/transcribe-2</link>
+      <description>Introducing Transcribe 2 — the new frontier for open-weight speech recognition</description>
+      <guid isPermaLink="false">https://cohere.com/blog/transcribe-2</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?auto=format&amp;fit=max&amp;q=80&amp;w=440" medium="image"/>
+        <media:thumbnail url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?auto=format&amp;fit=max&amp;q=80&amp;w=440"/>
+      </media:group>
+    </item>
+    <item>
+      <title>How Cohere’s AI helps Lemy support frontline workers</title>
+      <link>https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers</link>
+      <description>How Cohere’s AI helps Lemy support frontline workers</description>
+      <guid isPermaLink="false">https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/d48bb494fec6eae11dcd20ba0c24072bdfc513a1-3840x2160.png?auto=format&amp;fit=max&amp;q=80&amp;w=440" medium="image"/>
+        <media:thumbnail url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/d48bb494fec6eae11dcd20ba0c24072bdfc513a1-3840x2160.png?auto=format&amp;fit=max&amp;q=80&amp;w=440"/>
+      </media:group>
+    </item>
     <item>
       <title>Sovereign AI in Germany</title>
       <link>https://cohere.com/blog/sovereign-ai-in-germany</link>
@@ -2680,28 +2702,6 @@
       <media:group>
         <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/09/Expedition--19-.png" medium="image"/>
         <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/09/Expedition--19-.png"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Introducing Safety Modes</title>
-      <link>https://cohere.com/blog/intro-safety-modes</link>
-      <description>Introducing Safety Modes</description>
-      <guid isPermaLink="false">https://cohere.com/blog/intro-safety-modes</guid>
-      <pubDate>Fri, 30 Aug 2024 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/08/Safety-Modes.jpg" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/08/Safety-Modes.jpg"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Updates to the Command R Series</title>
-      <link>https://cohere.com/blog/command-series-0824</link>
-      <description>Updates to the Command R Series</description>
-      <guid isPermaLink="false">https://cohere.com/blog/command-series-0824</guid>
-      <pubDate>Fri, 30 Aug 2024 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2025/03/Blog-Command-R---R-.png" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2025/03/Blog-Command-R---R-.png"/>
       </media:group>
     </item>
     <item>
