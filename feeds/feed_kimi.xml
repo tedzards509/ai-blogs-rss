@@ -8,7 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 26 Nov 2026 03:41:46 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:55:52 +0000</lastBuildDate>
+    <item>
+      <title>Kimi K3.2 Flash</title>
+      <link>https://www.kimi.com/en/blog/kimi-k3-2-flash</link>
+      <description>Kimi K3.2 Flash</description>
+      <guid isPermaLink="false">https://www.kimi.com/en/blog/kimi-k3-2-flash</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/3ef3e780-1564-4652-bc42-698e775fc476.webp?x-tos-process=image%2Fresize%2Cm_fill%2Cw_1200%2Ch_630%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp" medium="image"/>
+        <media:thumbnail url="https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/3ef3e780-1564-4652-bc42-698e775fc476.webp?x-tos-process=image%2Fresize%2Cm_fill%2Cw_1200%2Ch_630%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp"/>
+      </media:group>
+    </item>
     <item>
       <title>Kimi K3.1 Pro</title>
       <link>https://www.kimi.com/en/blog/kimi-k3-1-pro</link>
@@ -16,8 +27,8 @@
       <guid isPermaLink="false">https://www.kimi.com/en/blog/kimi-k3-1-pro</guid>
       <pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate>
       <media:group>
-        <media:content url="https://statics.kimi.ai/kimi-blogs/kimi-k3-1/20261022/k3-1-pro-cover.webp" medium="image"/>
-        <media:thumbnail url="https://statics.kimi.ai/kimi-blogs/kimi-k3-1/20261022/k3-1-pro-cover.webp"/>
+        <media:content url="https://statics.kimi.ai/kimi-blogs/kimi-k3-1/20261022/k3-1-pro-cover.webp?x-tos-process=image%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp" medium="image"/>
+        <media:thumbnail url="https://statics.kimi.ai/kimi-blogs/kimi-k3-1/20261022/k3-1-pro-cover.webp?x-tos-process=image%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp"/>
       </media:group>
     </item>
     <item>
@@ -27,8 +38,8 @@
       <guid isPermaLink="false">https://www.kimi.com/en/blog/perception-bench</guid>
       <pubDate>Thu, 16 Jul 2026 00:00:00 +0000</pubDate>
       <media:group>
-        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-07-17/d9cs7m9l51jas5bslg30?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1" medium="image"/>
-        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-07-17/d9cs7m9l51jas5bslg30?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1"/>
+        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-07-17/d9cs7m9l51jas5bslg30?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp" medium="image"/>
+        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-07-17/d9cs7m9l51jas5bslg30?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp"/>
       </media:group>
     </item>
     <item>
@@ -38,8 +49,8 @@
       <guid isPermaLink="false">https://www.kimi.com/en/blog/kimi-k3</guid>
       <pubDate>Thu, 16 Jul 2026 00:00:00 +0000</pubDate>
       <media:group>
-        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-07-31/1d9m7dtaav1fc646ddl70?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1" medium="image"/>
-        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-07-31/1d9m7dtaav1fc646ddl70?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1"/>
+        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-07-31/1d9m7dtaav1fc646ddl70?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp" medium="image"/>
+        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-07-31/1d9m7dtaav1fc646ddl70?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp"/>
       </media:group>
     </item>
     <item>
@@ -49,8 +60,8 @@
       <guid isPermaLink="false">https://www.kimi.com/en/blog/kimi-k2-6</guid>
       <pubDate>Mon, 20 Apr 2026 00:00:00 +0000</pubDate>
       <media:group>
-        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-04-15/1d7fl3bt3v89kkehrijg0?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1" medium="image"/>
-        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-04-15/1d7fl3bt3v89kkehrijg0?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1"/>
+        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-04-15/1d7fl3bt3v89kkehrijg0?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp" medium="image"/>
+        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-04-15/1d7fl3bt3v89kkehrijg0?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp"/>
       </media:group>
     </item>
     <item>
@@ -60,8 +71,8 @@
       <guid isPermaLink="false">https://www.kimi.com/en/blog/agent-swarm</guid>
       <pubDate>Mon, 09 Feb 2026 00:00:00 +0000</pubDate>
       <media:group>
-        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-04-15/1d7fl30iav1fc6410uj80?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1" medium="image"/>
-        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-04-15/1d7fl30iav1fc6410uj80?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1"/>
+        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-04-15/1d7fl30iav1fc6410uj80?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp" medium="image"/>
+        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-04-15/1d7fl30iav1fc6410uj80?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp"/>
       </media:group>
     </item>
     <item>
@@ -71,8 +82,8 @@
       <guid isPermaLink="false">https://www.kimi.com/en/blog/worldvqa</guid>
       <pubDate>Tue, 03 Feb 2026 00:00:00 +0000</pubDate>
       <media:group>
-        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-02-13/1d67h0pf6rtp4tqfle6gg?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1" medium="image"/>
-        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-02-13/1d67h0pf6rtp4tqfle6gg?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1"/>
+        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-02-13/1d67h0pf6rtp4tqfle6gg?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp" medium="image"/>
+        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-02-13/1d67h0pf6rtp4tqfle6gg?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp"/>
       </media:group>
     </item>
     <item>
@@ -82,8 +93,8 @@
       <guid isPermaLink="false">https://www.kimi.com/en/blog/kimi-k2-5</guid>
       <pubDate>Tue, 27 Jan 2026 00:00:00 +0000</pubDate>
       <media:group>
-        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-02-13/1d67h0mv6rtp4tqfle5vg?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1" medium="image"/>
-        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-02-13/1d67h0mv6rtp4tqfle5vg?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1"/>
+        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-02-13/1d67h0mv6rtp4tqfle5vg?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp" medium="image"/>
+        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-02-13/1d67h0mv6rtp4tqfle5vg?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp"/>
       </media:group>
     </item>
     <item>
@@ -93,8 +104,8 @@
       <guid isPermaLink="false">https://www.kimi.com/en/blog/kimi-vendor-verifier</guid>
       <pubDate>Thu, 22 Jan 2026 00:00:00 +0000</pubDate>
       <media:group>
-        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-02-13/1d67h0k2av1fc645nt0h0?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1" medium="image"/>
-        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-02-13/1d67h0k2av1fc645nt0h0?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1"/>
+        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-02-13/1d67h0k2av1fc645nt0h0?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp" medium="image"/>
+        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-02-13/1d67h0k2av1fc645nt0h0?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp"/>
       </media:group>
     </item>
     <item>
@@ -104,8 +115,19 @@
       <guid isPermaLink="false">https://www.kimi.com/en/blog/kimi-k2-thinking</guid>
       <pubDate>Thu, 06 Nov 2025 00:00:00 +0000</pubDate>
       <media:group>
-        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-02-13/1d67h0hiav1fc645nt04g?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1" medium="image"/>
-        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-02-13/1d67h0hiav1fc645nt04g?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1"/>
+        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-02-13/1d67h0hiav1fc645nt04g?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp" medium="image"/>
+        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-02-13/1d67h0hiav1fc645nt04g?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Kimi-K2-Instruct-0905</title>
+      <link>https://www.kimi.com/en/blog/kimi-k2-instruct-0905</link>
+      <description>Kimi-K2-Instruct-0905</description>
+      <guid isPermaLink="false">https://www.kimi.com/en/blog/kimi-k2-instruct-0905</guid>
+      <pubDate>Fri, 05 Sep 2025 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-03-25/1d71tdsudcmosb3tpmud0?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp" medium="image"/>
+        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-03-25/1d71tdsudcmosb3tpmud0?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp"/>
       </media:group>
     </item>
     <item>
@@ -115,8 +137,107 @@
       <guid isPermaLink="false">https://www.kimi.com/en/blog/kimi-k2</guid>
       <pubDate>Fri, 11 Jul 2025 00:00:00 +0000</pubDate>
       <media:group>
-        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-02-13/1d67h0e6dcmosb3rlfcsg?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1" medium="image"/>
-        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-02-13/1d67h0e6dcmosb3rlfcsg?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1"/>
+        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-02-13/1d67h0e6dcmosb3rlfcsg?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp" medium="image"/>
+        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-02-13/1d67h0e6dcmosb3rlfcsg?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Kimi-Researcher</title>
+      <link>https://www.kimi.com/en/blog/kimi-researcher</link>
+      <description>Kimi-Researcher</description>
+      <guid isPermaLink="false">https://www.kimi.com/en/blog/kimi-researcher</guid>
+      <pubDate>Fri, 20 Jun 2025 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-03-25/1d71te5aav1fc647s9g90?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp" medium="image"/>
+        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-03-25/1d71te5aav1fc647s9g90?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Kimi-Dev</title>
+      <link>https://www.kimi.com/en/blog/kimi-dev</link>
+      <description>Kimi-Dev</description>
+      <guid isPermaLink="false">https://www.kimi.com/en/blog/kimi-dev</guid>
+      <pubDate>Tue, 17 Jun 2025 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-03-25/1d71tea6dcmosb3tpn0e0?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp" medium="image"/>
+        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-03-25/1d71tea6dcmosb3tpn0e0?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Kimi-Audio</title>
+      <link>https://www.kimi.com/en/blog/kimi-audio</link>
+      <description>Kimi-Audio</description>
+      <guid isPermaLink="false">https://www.kimi.com/en/blog/kimi-audio</guid>
+      <pubDate>Sat, 26 Apr 2025 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-03-25/1d71teed3v89kkegmsvo0?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp" medium="image"/>
+        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-03-25/1d71teed3v89kkegmsvo0?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Kimina-Prover Preview</title>
+      <link>https://www.kimi.com/en/blog/kimina-prover-preview</link>
+      <description>Kimina-Prover Preview</description>
+      <guid isPermaLink="false">https://www.kimi.com/en/blog/kimina-prover-preview</guid>
+      <pubDate>Tue, 15 Apr 2025 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-03-25/1d71tein6rtp4tq9po6h0?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp" medium="image"/>
+        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-03-25/1d71tein6rtp4tq9po6h0?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Kimi-VL</title>
+      <link>https://www.kimi.com/en/blog/kimi-vl</link>
+      <description>Kimi-VL</description>
+      <guid isPermaLink="false">https://www.kimi.com/en/blog/kimi-vl</guid>
+      <pubDate>Thu, 10 Apr 2025 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-03-25/1d71tdlmdcmosb3tpmsig?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp" medium="image"/>
+        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-03-25/1d71tdlmdcmosb3tpmsig?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Muon is Scalable for LLM Training</title>
+      <link>https://www.kimi.com/en/blog/moonlight</link>
+      <description>Muon is Scalable for LLM Training</description>
+      <guid isPermaLink="false">https://www.kimi.com/en/blog/moonlight</guid>
+      <pubDate>Sun, 23 Feb 2025 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-03-25/1d71teo1l51jas5dtnj8g?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp" medium="image"/>
+        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-03-25/1d71teo1l51jas5dtnj8g?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp"/>
+      </media:group>
+    </item>
+    <item>
+      <title>MoBA: Mixture of Block Attention for Long-Context LLMs</title>
+      <link>https://www.kimi.com/en/blog/moba</link>
+      <description>MoBA: Mixture of Block Attention for Long-Context LLMs</description>
+      <guid isPermaLink="false">https://www.kimi.com/en/blog/moba</guid>
+      <pubDate>Tue, 18 Feb 2025 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-03-25/1d71tet1l51jas5dtnjr0?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp" medium="image"/>
+        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-03-25/1d71tet1l51jas5dtnjr0?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Kimi K1.5: Scaling Reinforcement Learning with LLMs</title>
+      <link>https://www.kimi.com/en/blog/kimi-k1-5</link>
+      <description>Kimi K1.5: Scaling Reinforcement Learning with LLMs</description>
+      <guid isPermaLink="false">https://www.kimi.com/en/blog/kimi-k1-5</guid>
+      <pubDate>Mon, 20 Jan 2025 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-03-25/1d71tf1qav1fc647s9li0?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp" medium="image"/>
+        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-03-25/1d71tf1qav1fc647s9li0?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving</title>
+      <link>https://www.kimi.com/en/blog/mooncake</link>
+      <description>Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving</description>
+      <guid isPermaLink="false">https://www.kimi.com/en/blog/mooncake</guid>
+      <pubDate>Wed, 26 Jun 2024 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-03-25/1d71tf7vf2ena622715pg?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp" medium="image"/>
+        <media:thumbnail url="https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/2/2026-03-25/1d71tf7vf2ena622715pg?x-tos-process=image%2Fauto-orient%2C1%2Fstrip%2Fignore-error%2C1%2Fresize%2Cm_lfit%2Cw_3840%2Fquality%2Cq_75%2Fformat%2Cwebp"/>
       </media:group>
     </item>
   </channel>
