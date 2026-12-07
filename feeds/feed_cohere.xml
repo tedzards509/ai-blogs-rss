@@ -8,7 +8,95 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:30:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:14:17 +0000</lastBuildDate>
+    <item>
+      <title>Video interview: Why AMD partners with Cohere</title>
+      <link>https://cohere.com/blog/video-interview-amd-cohere</link>
+      <description>Video interview: Why AMD partners with Cohere</description>
+      <guid isPermaLink="false">https://cohere.com/blog/video-interview-amd-cohere</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/9e737067a537ef4bcf7bd3b9faa22320bb3dd7c6-3840x2160.png?auto=format&amp;fit=max&amp;q=80&amp;w=440" medium="image"/>
+        <media:thumbnail url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/9e737067a537ef4bcf7bd3b9faa22320bb3dd7c6-3840x2160.png?auto=format&amp;fit=max&amp;q=80&amp;w=440"/>
+      </media:group>
+    </item>
+    <item>
+      <title>How AI amplifies what makes us unique</title>
+      <link>https://cohere.com/blog/how-ai-amplifies-what-makes-us-unique</link>
+      <description>How AI amplifies what makes us unique</description>
+      <guid isPermaLink="false">https://cohere.com/blog/how-ai-amplifies-what-makes-us-unique</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/2648f3060896bd690427f266b8a91e9692fb9381-7008x3942.png?auto=format&amp;fit=max&amp;q=80&amp;w=440" medium="image"/>
+        <media:thumbnail url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/2648f3060896bd690427f266b8a91e9692fb9381-7008x3942.png?auto=format&amp;fit=max&amp;q=80&amp;w=440"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Introducing North Code: The sovereign AI coding platform, built for enterprise control</title>
+      <link>https://cohere.com/blog/introducing-north-code</link>
+      <description>Introducing North Code: The sovereign AI coding platform, built for enterprise control</description>
+      <guid isPermaLink="false">https://cohere.com/blog/introducing-north-code</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/60877ad7947c2976a3c39ea36a1007bc28868d6b-3840x2160.png?auto=format&amp;fit=max&amp;q=80&amp;w=1200" medium="image"/>
+        <media:thumbnail url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/60877ad7947c2976a3c39ea36a1007bc28868d6b-3840x2160.png?auto=format&amp;fit=max&amp;q=80&amp;w=1200"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Parse 5.1 — faster, smarter enterprise parsing in 80 languages.</title>
+      <link>https://cohere.com/blog/parse-5-1</link>
+      <description>Parse 5.1 — faster, smarter enterprise parsing in 80 languages.</description>
+      <guid isPermaLink="false">https://cohere.com/blog/parse-5-1</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/cb3c50bae1a6b56b43ead52774e684c876ea1092-3840x2160.png?auto=format&amp;fit=max&amp;q=80&amp;w=440" medium="image"/>
+        <media:thumbnail url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/cb3c50bae1a6b56b43ead52774e684c876ea1092-3840x2160.png?auto=format&amp;fit=max&amp;q=80&amp;w=440"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Air-gapped AI: How it works, security benefits, and limitations</title>
+      <link>https://cohere.com/blog/air-gapped-ai</link>
+      <description>Air-gapped AI: How it works, security benefits, and limitations</description>
+      <guid isPermaLink="false">https://cohere.com/blog/air-gapped-ai</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/00e74a8ca6acadb51ba3f5327cf9e92a5766c636-3840x2160.png?auto=format&amp;fit=max&amp;q=80&amp;w=440" medium="image"/>
+        <media:thumbnail url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/00e74a8ca6acadb51ba3f5327cf9e92a5766c636-3840x2160.png?auto=format&amp;fit=max&amp;q=80&amp;w=440"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Improving AI productivity: How exceptions reveal opportunities to save more time</title>
+      <link>https://cohere.com/blog/ai-workflow-exceptions</link>
+      <description>Improving AI productivity: How exceptions reveal opportunities to save more time</description>
+      <guid isPermaLink="false">https://cohere.com/blog/ai-workflow-exceptions</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/23db1aa77c89deab03a0cdeaa35378eb7da99342-3840x2160.png?auto=format&amp;fit=max&amp;q=80&amp;w=440" medium="image"/>
+        <media:thumbnail url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/23db1aa77c89deab03a0cdeaa35378eb7da99342-3840x2160.png?auto=format&amp;fit=max&amp;q=80&amp;w=440"/>
+      </media:group>
+    </item>
+    <item>
+      <title>Introducing Transcribe 2 — the new frontier for open-weight speech recognition</title>
+      <link>https://cohere.com/blog/transcribe-2</link>
+      <description>Introducing Transcribe 2 — the new frontier for open-weight speech recognition</description>
+      <guid isPermaLink="false">https://cohere.com/blog/transcribe-2</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?auto=format&amp;fit=max&amp;q=80&amp;w=440" medium="image"/>
+        <media:thumbnail url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?auto=format&amp;fit=max&amp;q=80&amp;w=440"/>
+      </media:group>
+    </item>
+    <item>
+      <title>How Cohere’s AI helps Lemy support frontline workers</title>
+      <link>https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers</link>
+      <description>How Cohere’s AI helps Lemy support frontline workers</description>
+      <guid isPermaLink="false">https://cohere.com/blog/how-coheres-ai-helps-lemy-support-frontline-workers</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <media:group>
+        <media:content url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/d48bb494fec6eae11dcd20ba0c24072bdfc513a1-3840x2160.png?auto=format&amp;fit=max&amp;q=80&amp;w=440" medium="image"/>
+        <media:thumbnail url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/d48bb494fec6eae11dcd20ba0c24072bdfc513a1-3840x2160.png?auto=format&amp;fit=max&amp;q=80&amp;w=440"/>
+      </media:group>
+    </item>
     <item>
       <title>Sovereign AI in Germany</title>
       <link>https://cohere.com/blog/sovereign-ai-in-germany</link>
@@ -82,8 +170,8 @@
       <guid isPermaLink="false">https://cohere.com/blog/cohere-expands-its-sovereign-ai-platform-with-aisle-and-cubic</guid>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
       <media:group>
-        <media:content url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/7a06e826c9fb34189fdd3344a3de747cc99d53a6-7680x4320.png?auto=format&amp;fit=max&amp;q=80&amp;w=1200" medium="image"/>
-        <media:thumbnail url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/7a06e826c9fb34189fdd3344a3de747cc99d53a6-7680x4320.png?auto=format&amp;fit=max&amp;q=80&amp;w=1200"/>
+        <media:content url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/7a06e826c9fb34189fdd3344a3de747cc99d53a6-7680x4320.png?auto=format&amp;fit=max&amp;q=80&amp;w=440" medium="image"/>
+        <media:thumbnail url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/7a06e826c9fb34189fdd3344a3de747cc99d53a6-7680x4320.png?auto=format&amp;fit=max&amp;q=80&amp;w=440"/>
       </media:group>
     </item>
     <item>
@@ -1330,17 +1418,6 @@
       </media:group>
     </item>
     <item>
-      <title>Cohere achieves ISO 42001 and ISO 27001 certifications</title>
-      <link>https://cohere.com/blog/iso-42001-and-iso-27001-certifications</link>
-      <description>Cohere achieves ISO 42001 and ISO 27001 certifications</description>
-      <guid isPermaLink="false">https://cohere.com/blog/iso-42001-and-iso-27001-certifications</guid>
-      <pubDate>Fri, 27 Jun 2025 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2025/06/Security--1-of-3-.png" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2025/06/Security--1-of-3-.png"/>
-      </media:group>
-    </item>
-    <item>
       <title>Enterprise AI security challenges and solutions</title>
       <link>https://cohere.com/blog/ai-security-challenges-and-solutions-webinar</link>
       <description>Enterprise AI security challenges and solutions</description>
@@ -1437,28 +1514,6 @@
       <media:group>
         <media:content url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/e651c6012ec05f40ff1de10119fc3d9940a1b68a-2000x1000.png?auto=format&amp;fit=max&amp;q=80&amp;w=440" medium="image"/>
         <media:thumbnail url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/e651c6012ec05f40ff1de10119fc3d9940a1b68a-2000x1000.png?auto=format&amp;fit=max&amp;q=80&amp;w=440"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Master agentic AI deployment</title>
-      <link>https://cohere.com/blog/agentic-ai-deployment</link>
-      <description>Master agentic AI deployment</description>
-      <guid isPermaLink="false">https://cohere.com/blog/agentic-ai-deployment</guid>
-      <pubDate>Fri, 30 May 2025 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2025/06/Mastering-Agentic-AI_-Understanding-the-3-pillars.png" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2025/06/Mastering-Agentic-AI_-Understanding-the-3-pillars.png"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Five ways to modernize manufacturing with AI</title>
-      <link>https://cohere.com/blog/manufacturing-and-supply-chain-with-ai</link>
-      <description>Five ways to modernize manufacturing with AI</description>
-      <guid isPermaLink="false">https://cohere.com/blog/manufacturing-and-supply-chain-with-ai</guid>
-      <pubDate>Wed, 28 May 2025 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2025/05/Challenges-of-AI-in-manufacturing-and-supply-chain--1-.png" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2025/05/Challenges-of-AI-in-manufacturing-and-supply-chain--1-.png"/>
       </media:group>
     </item>
     <item>
@@ -1649,17 +1704,6 @@
       </media:group>
     </item>
     <item>
-      <title>An introduction to AI API</title>
-      <link>https://cohere.com/blog/api-ai</link>
-      <description>An introduction to AI API</description>
-      <guid isPermaLink="false">https://cohere.com/blog/api-ai</guid>
-      <pubDate>Wed, 23 Apr 2025 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2025/07/API-AI.png" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2025/07/API-AI.png"/>
-      </media:group>
-    </item>
-    <item>
       <title>AI scaling for business success: A practical guide</title>
       <link>https://cohere.com/blog/ai-scaling</link>
       <description>AI scaling for business success: A practical guide</description>
@@ -1789,17 +1833,6 @@
       <media:group>
         <media:content url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/5d215cdc3764b7ae4e87b210a8dc9eb838e0c823-2000x1000.png?auto=format&amp;fit=max&amp;q=80&amp;w=440" medium="image"/>
         <media:thumbnail url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/5d215cdc3764b7ae4e87b210a8dc9eb838e0c823-2000x1000.png?auto=format&amp;fit=max&amp;q=80&amp;w=440"/>
-      </media:group>
-    </item>
-    <item>
-      <title>The AI shift in healthcare: A playbook for technical leaders</title>
-      <link>https://cohere.com/blog/the-ai-shift-in-healthcare</link>
-      <description>The AI shift in healthcare: A playbook for technical leaders</description>
-      <guid isPermaLink="false">https://cohere.com/blog/the-ai-shift-in-healthcare</guid>
-      <pubDate>Wed, 26 Mar 2025 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2025/03/173403---Blog-Hero-Imagery---Accelerating-AI-deployment_-How-to-get-it-right----Feb-2025---Opt-3--1-.png" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2025/03/173403---Blog-Hero-Imagery---Accelerating-AI-deployment_-How-to-get-it-right----Feb-2025---Opt-3--1-.png"/>
       </media:group>
     </item>
     <item>
@@ -2001,17 +2034,6 @@
       </media:group>
     </item>
     <item>
-      <title>BambooHR takes on AI: A chat with Alan Whitaker</title>
-      <link>https://cohere.com/blog/bamboohr-takes-on-ai</link>
-      <description>BambooHR takes on AI: A chat with Alan Whitaker</description>
-      <guid isPermaLink="false">https://cohere.com/blog/bamboohr-takes-on-ai</guid>
-      <pubDate>Mon, 24 Feb 2025 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2025/02/BambooHR-Customer-Story_blog-hero.png" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2025/02/BambooHR-Customer-Story_blog-hero.png"/>
-      </media:group>
-    </item>
-    <item>
       <title>AI applications for modern businesses</title>
       <link>https://cohere.com/blog/ai-application</link>
       <description>AI applications for modern businesses</description>
@@ -2119,17 +2141,6 @@
       <media:group>
         <media:content url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/0f49783017713342e755380f41f881b2c03abfc1-2000x1000.png?auto=format&amp;fit=max&amp;q=80&amp;w=440" medium="image"/>
         <media:thumbnail url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/0f49783017713342e755380f41f881b2c03abfc1-2000x1000.png?auto=format&amp;fit=max&amp;q=80&amp;w=440"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Meet North: Your AI workspace for real productivity gains</title>
-      <link>https://cohere.com/blog/meet-north</link>
-      <description>Meet North: Your AI workspace for real productivity gains</description>
-      <guid isPermaLink="false">https://cohere.com/blog/meet-north</guid>
-      <pubDate>Fri, 31 Jan 2025 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2025/04/AI-workspace-for-real-productivity-gains.png" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2025/04/AI-workspace-for-real-productivity-gains.png"/>
       </media:group>
     </item>
     <item>
@@ -2342,28 +2353,6 @@
       </media:group>
     </item>
     <item>
-      <title>Notion enhances workspace search with Cohere Rerank</title>
-      <link>https://cohere.com/blog/notion-enhances-workspace-search-with-cohere-rerank</link>
-      <description>Notion enhances workspace search with Cohere Rerank</description>
-      <guid isPermaLink="false">https://cohere.com/blog/notion-enhances-workspace-search-with-cohere-rerank</guid>
-      <pubDate>Fri, 13 Dec 2024 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/12/Notion-Customer-Study_Hero.png" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/12/Notion-Customer-Study_Hero.png"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Introducing Command R7B: Fast and efficient generative AI</title>
-      <link>https://cohere.com/blog/command-r7b</link>
-      <description>Introducing Command R7B: Fast and efficient generative AI</description>
-      <guid isPermaLink="false">https://cohere.com/blog/command-r7b</guid>
-      <pubDate>Fri, 13 Dec 2024 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/12/Hero--1-.png" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/12/Hero--1-.png"/>
-      </media:group>
-    </item>
-    <item>
       <title>What is RAG? Understanding the latest evolution of GenAI</title>
       <link>https://cohere.com/blog/what-is-rag</link>
       <description>What is RAG? Understanding the latest evolution of GenAI</description>
@@ -2394,28 +2383,6 @@
       <media:group>
         <media:content url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/5119af279f2d9b1f883fe616da8e41866e8e157f-1920x960.png?auto=format&amp;fit=max&amp;q=80&amp;w=440" medium="image"/>
         <media:thumbnail url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/5119af279f2d9b1f883fe616da8e41866e8e157f-1920x960.png?auto=format&amp;fit=max&amp;q=80&amp;w=440"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Get started with tailored, secure AI agents</title>
-      <link>https://cohere.com/blog/get-started-with-ai-agents</link>
-      <description>Get started with tailored, secure AI agents</description>
-      <guid isPermaLink="false">https://cohere.com/blog/get-started-with-ai-agents</guid>
-      <pubDate>Thu, 28 Nov 2024 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2025/05/A-practical-guide-to-predictive-maintenance.png" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2025/05/A-practical-guide-to-predictive-maintenance.png"/>
-      </media:group>
-    </item>
-    <item>
-      <title>How do we measure the ROI of generative AI?</title>
-      <link>https://cohere.com/blog/how-do-we-measure-the-roi-of-generative-ai-2</link>
-      <description>How do we measure the ROI of generative AI?</description>
-      <guid isPermaLink="false">https://cohere.com/blog/how-do-we-measure-the-roi-of-generative-ai-2</guid>
-      <pubDate>Mon, 25 Nov 2024 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2025/05/Designing-an-AI-assistant-that-workers-will-love.png" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2025/05/Designing-an-AI-assistant-that-workers-will-love.png"/>
       </media:group>
     </item>
     <item>
@@ -2460,28 +2427,6 @@
       <media:group>
         <media:content url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/4e6635ee678c9f6ce341e0d163d531b097b02035-2484x1240.png?auto=format&amp;fit=max&amp;q=80&amp;w=440" medium="image"/>
         <media:thumbnail url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/4e6635ee678c9f6ce341e0d163d531b097b02035-2484x1240.png?auto=format&amp;fit=max&amp;q=80&amp;w=440"/>
-      </media:group>
-    </item>
-    <item>
-      <title>The future of AI code assistants: Insights from Tabnine</title>
-      <link>https://cohere.com/blog/the-future-of-ai-code-assistants-insights-from-tabnine</link>
-      <description>The future of AI code assistants: Insights from Tabnine</description>
-      <guid isPermaLink="false">https://cohere.com/blog/the-future-of-ai-code-assistants-insights-from-tabnine</guid>
-      <pubDate>Fri, 01 Nov 2024 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/10/241025_blog-hero_Future-of-AI-Code-Assistants.png" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/10/241025_blog-hero_Future-of-AI-Code-Assistants.png"/>
-      </media:group>
-    </item>
-    <item>
-      <title>AI search goes multimodal</title>
-      <link>https://cohere.com/blog/ai-search-goes-multimodal</link>
-      <description>AI search goes multimodal</description>
-      <guid isPermaLink="false">https://cohere.com/blog/ai-search-goes-multimodal</guid>
-      <pubDate>Thu, 31 Oct 2024 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/12/Cohere-Blog-Banner_AI-for-Enterprise_11-29-23.jpg" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/12/Cohere-Blog-Banner_AI-for-Enterprise_11-29-23.jpg"/>
       </media:group>
     </item>
     <item>
@@ -2540,28 +2485,6 @@
       </media:group>
     </item>
     <item>
-      <title>Braving AI: A conversation with McKinsey’s Louise Herring</title>
-      <link>https://cohere.com/blog/braving-ai-a-conversation-with-mckinseys-louise-herring</link>
-      <description>Braving AI: A conversation with McKinsey’s Louise Herring</description>
-      <guid isPermaLink="false">https://cohere.com/blog/braving-ai-a-conversation-with-mckinseys-louise-herring</guid>
-      <pubDate>Thu, 17 Oct 2024 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/10/241010_blog-hero_Braving-AI.png" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/10/241010_blog-hero_Braving-AI.png"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Designing AI assistants that workers will love to use</title>
-      <link>https://cohere.com/blog/designing-ai-assistants-that-workers-will-love-to-use</link>
-      <description>Designing AI assistants that workers will love to use</description>
-      <guid isPermaLink="false">https://cohere.com/blog/designing-ai-assistants-that-workers-will-love-to-use</guid>
-      <pubDate>Mon, 14 Oct 2024 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2025/05/Anomaly-detection_-definitions--techniques--and-future-trends.png" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2025/05/Anomaly-detection_-definitions--techniques--and-future-trends.png"/>
-      </media:group>
-    </item>
-    <item>
       <title>From data chaos to clarity: Unlock enterprise AI value</title>
       <link>https://cohere.com/blog/from-data-chaos-to-clarity-unlock-enterprise-ai-value</link>
       <description>From data chaos to clarity: Unlock enterprise AI value</description>
@@ -2573,17 +2496,6 @@
       </media:group>
     </item>
     <item>
-      <title>Updates to Command R fine-tuning</title>
-      <link>https://cohere.com/blog/fine-tuning-command0824</link>
-      <description>Updates to Command R fine-tuning</description>
-      <guid isPermaLink="false">https://cohere.com/blog/fine-tuning-command0824</guid>
-      <pubDate>Thu, 03 Oct 2024 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/10/Command-R-08-2024-Fine-tuning.png" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/10/Command-R-08-2024-Fine-tuning.png"/>
-      </media:group>
-    </item>
-    <item>
       <title>AI productivity: How AI is transforming the workplace</title>
       <link>https://cohere.com/blog/ai-productivity</link>
       <description>AI productivity: How AI is transforming the workplace</description>
@@ -2592,28 +2504,6 @@
       <media:group>
         <media:content url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/7b8d16c9f9760bbd65b3bc408474afe031d44a23-2484x1240.png?auto=format&amp;fit=max&amp;q=80&amp;w=440" medium="image"/>
         <media:thumbnail url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/7b8d16c9f9760bbd65b3bc408474afe031d44a23-2484x1240.png?auto=format&amp;fit=max&amp;q=80&amp;w=440"/>
-      </media:group>
-    </item>
-    <item>
-      <title>LLM reasoning sets new benchmarks for AI</title>
-      <link>https://cohere.com/blog/llm-reasoning-sets-new-benchmarks-for-ai</link>
-      <description>LLM reasoning sets new benchmarks for AI</description>
-      <guid isPermaLink="false">https://cohere.com/blog/llm-reasoning-sets-new-benchmarks-for-ai</guid>
-      <pubDate>Fri, 27 Sep 2024 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/10/Cohere-Blog-Banner_AI-for-Enterprise_11-29-23-1.jpg" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/10/Cohere-Blog-Banner_AI-for-Enterprise_11-29-23-1.jpg"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Introducing updated APIs</title>
-      <link>https://cohere.com/blog/new-api-v2</link>
-      <description>Introducing updated APIs</description>
-      <guid isPermaLink="false">https://cohere.com/blog/new-api-v2</guid>
-      <pubDate>Fri, 27 Sep 2024 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/09/blog-hero-V2-API.png" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/09/blog-hero-V2-API.png"/>
       </media:group>
     </item>
     <item>
@@ -2647,72 +2537,6 @@
       <media:group>
         <media:content url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/10f844e2864870e3e8865732a1d4507c503c632f-2484x1240.png?auto=format&amp;fit=max&amp;q=80&amp;w=440" medium="image"/>
         <media:thumbnail url="https://cdn.sanity.io/images/rjtqmwfu/web3-prod/10f844e2864870e3e8865732a1d4507c503c632f-2484x1240.png?auto=format&amp;fit=max&amp;q=80&amp;w=440"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Cohere and NRI collaborate to launch new financial AI platform</title>
-      <link>https://cohere.com/blog/nri-collaboration</link>
-      <description>Cohere and NRI collaborate to launch new financial AI platform</description>
-      <guid isPermaLink="false">https://cohere.com/blog/nri-collaboration</guid>
-      <pubDate>Tue, 10 Sep 2024 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/09/Cohere-x-Nomura-Research-Institute.png" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/09/Cohere-x-Nomura-Research-Institute.png"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Expedition Aya: empowering exploration of the next frontier</title>
-      <link>https://cohere.com/blog/empowering-others-to-explore-the-next-frontier-expedition-aya</link>
-      <description>Expedition Aya: empowering exploration of the next frontier</description>
-      <guid isPermaLink="false">https://cohere.com/blog/empowering-others-to-explore-the-next-frontier-expedition-aya</guid>
-      <pubDate>Tue, 10 Sep 2024 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/09/Expedition--18--1.png" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/09/Expedition--18--1.png"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Aya: powering a global language revolution</title>
-      <link>https://cohere.com/blog/aya-powering-a-global-language-revolution</link>
-      <description>Aya: powering a global language revolution</description>
-      <guid isPermaLink="false">https://cohere.com/blog/aya-powering-a-global-language-revolution</guid>
-      <pubDate>Tue, 10 Sep 2024 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/09/Expedition--19-.png" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/09/Expedition--19-.png"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Introducing Safety Modes</title>
-      <link>https://cohere.com/blog/intro-safety-modes</link>
-      <description>Introducing Safety Modes</description>
-      <guid isPermaLink="false">https://cohere.com/blog/intro-safety-modes</guid>
-      <pubDate>Fri, 30 Aug 2024 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/08/Safety-Modes.jpg" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/08/Safety-Modes.jpg"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Updates to the Command R Series</title>
-      <link>https://cohere.com/blog/command-series-0824</link>
-      <description>Updates to the Command R Series</description>
-      <guid isPermaLink="false">https://cohere.com/blog/command-series-0824</guid>
-      <pubDate>Fri, 30 Aug 2024 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2025/03/Blog-Command-R---R-.png" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2025/03/Blog-Command-R---R-.png"/>
-      </media:group>
-    </item>
-    <item>
-      <title>Hype or not, AI is here to stay and growing fast</title>
-      <link>https://cohere.com/blog/hype-or-not-ai-is-here-to-stay-and-growing-fast</link>
-      <description>Hype or not, AI is here to stay and growing fast</description>
-      <guid isPermaLink="false">https://cohere.com/blog/hype-or-not-ai-is-here-to-stay-and-growing-fast</guid>
-      <pubDate>Fri, 30 Aug 2024 00:00:00 +0000</pubDate>
-      <media:group>
-        <media:content url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/10/Cohere-Blog-Banner_AI-for-Enterprise_11-29-23.jpg" medium="image"/>
-        <media:thumbnail url="https://storage.ghost.io/c/81/47/8147eb50-617d-4929-b563-3922b88421fd/content/images/2024/10/Cohere-Blog-Banner_AI-for-Enterprise_11-29-23.jpg"/>
       </media:group>
     </item>
     <item>

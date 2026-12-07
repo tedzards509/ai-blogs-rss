@@ -8,11 +8,35 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:30:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:14:01 +0000</lastBuildDate>
+    <item>
+      <title>Market beyond your means</title>
+      <link>https://openai.com/index/market-beyond-your-means</link>
+      <description>&lt;p&gt;Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/index/market-beyond-your-means</guid>
+      <category>Product</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Meet Skydive</title>
+      <link>https://openai.com/index/meet-skydive</link>
+      <description>&lt;p&gt;Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/index/meet-skydive</guid>
+      <category>Product</category>
+      <pubDate>Mon, 14 Dec 2026 18:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing GPT‑6.3 Astra</title>
+      <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
+      <description>&lt;p&gt;We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-3-astra</guid>
+      <category>Product</category>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Bringing dots to more people in ChatGPT</title>
       <link>https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</link>
-      <description>Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.</description>
+      <description>&lt;p&gt;Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/bringing-dots-to-more-people-in-chatgpt</guid>
       <category>Product</category>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
@@ -20,7 +44,7 @@
     <item>
       <title>Introducing GPT-6.2 Astra and Sol</title>
       <link>https://openai.com/index/introducing-gpt-6-2-astra-sol</link>
-      <description>Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.</description>
+      <description>&lt;p&gt;Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-2-astra-sol</guid>
       <category>Product</category>
       <pubDate>Tue, 17 Nov 2026 17:45:00 +0000</pubDate>
@@ -28,18 +52,10 @@
     <item>
       <title>Introducing ChatGPT for Sales</title>
       <link>https://openai.com/index/introducing-chatgpt-for-sales</link>
-      <description>Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.</description>
+      <description>&lt;p&gt;Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-chatgpt-for-sales</guid>
       <category>Product</category>
       <pubDate>Tue, 17 Nov 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>More ways to move care forward with ChatGPT for Healthcare</title>
-      <link>https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare</link>
-      <description>Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.</description>
-      <guid isPermaLink="false">https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare</guid>
-      <category>Product</category>
-      <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Advancing computer-use agents for healthcare teams</title>
@@ -50,9 +66,17 @@
       <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>More ways to move care forward with ChatGPT for Healthcare</title>
+      <link>https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare</link>
+      <description>&lt;p&gt;Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare</guid>
+      <category>Product</category>
+      <pubDate>Mon, 16 Nov 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Introducing ChatGPT Wallet</title>
       <link>https://openai.com/index/introducing-chatgpt-wallet</link>
-      <description>Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.</description>
+      <description>&lt;p&gt;Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-chatgpt-wallet</guid>
       <category>Product</category>
       <pubDate>Fri, 13 Nov 2026 15:00:00 +0000</pubDate>
@@ -60,7 +84,7 @@
     <item>
       <title>Introducing Businesses in ChatGPT</title>
       <link>https://openai.com/index/introducing-businesses-chatgpt</link>
-      <description>Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.</description>
+      <description>&lt;p&gt;Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-businesses-chatgpt</guid>
       <category>Product</category>
       <pubDate>Tue, 10 Nov 2026 10:00:00 +0000</pubDate>
@@ -68,7 +92,7 @@
     <item>
       <title>ChatGPT Enterprise now available in AWS Marketplace</title>
       <link>https://openai.com/index/chatgpt-enterprise-aws-marketplace</link>
-      <description>ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships.</description>
+      <description>&lt;p&gt;ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/chatgpt-enterprise-aws-marketplace</guid>
       <category>Product</category>
       <pubDate>Mon, 09 Nov 2026 19:00:00 +0000</pubDate>
@@ -76,7 +100,7 @@
     <item>
       <title>GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents</title>
       <link>https://openai.com/index/introducing-gpt-6-cyber</link>
-      <description>Introducing GPT‑6 Cyber, OpenAI’s cybersecurity model for finding exploitable vulnerabilities and developing fixes, trained to stay within authorized scope.</description>
+      <description>&lt;p&gt;Introducing GPT‑6 Cyber, OpenAI’s cybersecurity model for finding exploitable vulnerabilities and developing fixes, trained to stay within authorized scope.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-cyber</guid>
       <category>Product</category>
       <pubDate>Thu, 05 Nov 2026 09:00:00 +0000</pubDate>
@@ -84,7 +108,7 @@
     <item>
       <title>Daybreak Red is now available in AWS GovCloud (US-East)</title>
       <link>https://openai.com/index/daybreak-red-aws-govcloud</link>
-      <description>Daybreak Red brings GPT-5.6 Cyber to approved customers in AWS GovCloud (US-East) through Amazon Bedrock for authorized cybersecurity work.</description>
+      <description>&lt;p&gt;Daybreak Red brings GPT-5.6 Cyber to approved customers in AWS GovCloud (US-East) through Amazon Bedrock for authorized cybersecurity work.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/daybreak-red-aws-govcloud</guid>
       <category>Product</category>
       <pubDate>Wed, 04 Nov 2026 07:00:00 +0000</pubDate>
@@ -92,7 +116,7 @@
     <item>
       <title>Introducing Images 2.6</title>
       <link>https://openai.com/index/introducing-images-2-6</link>
-      <description>Images 2.6 brings faster image generation, GIF creation, more precise editing, and new API controls across ChatGPT, Codex, and the API.</description>
+      <description>&lt;p&gt;Images 2.6 brings faster image generation, GIF creation, more precise editing, and new API controls across ChatGPT, Codex, and the API.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-images-2-6</guid>
       <category>Product</category>
       <pubDate>Wed, 04 Nov 2026 00:00:00 +0000</pubDate>
@@ -100,7 +124,7 @@
     <item>
       <title>Introducing GPT-6.1 Terra</title>
       <link>https://openai.com/index/introducing-gpt-6-1-terra</link>
-      <description>Delivering fast and capable computer use at scale</description>
+      <description>&lt;p&gt;Delivering fast and capable computer use at scale&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-1-terra</guid>
       <category>Product</category>
       <pubDate>Mon, 26 Oct 2026 18:00:00 +0000</pubDate>
@@ -108,7 +132,7 @@
     <item>
       <title>Build more responsive apps with the Decisions API</title>
       <link>https://openai.com/index/decisions-api</link>
-      <description>Fast, focused, low-cost decisions for any application.</description>
+      <description>&lt;p&gt;Fast, focused, low-cost decisions for any application.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/decisions-api</guid>
       <category>Product</category>
       <pubDate>Thu, 22 Oct 2026 19:00:00 +0000</pubDate>
@@ -116,7 +140,7 @@
     <item>
       <title>ChatGPT Ads expands to 26 new countries as over 100,000 advertisers have used the platform</title>
       <link>https://openai.com/index/chatgpt-ads-expands-26-new-countries</link>
-      <description>From local businesses to global brands, more advertisers can now reach people as they explore, compare and decide what to buy in ChatGPT.</description>
+      <description>&lt;p&gt;From local businesses to global brands, more advertisers can now reach people as they explore, compare and decide what to buy in ChatGPT.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/chatgpt-ads-expands-26-new-countries</guid>
       <category>Product</category>
       <pubDate>Wed, 21 Oct 2026 13:00:00 +0000</pubDate>
@@ -124,7 +148,7 @@
     <item>
       <title>Helping teens learn, plan, and shape the future of AI</title>
       <link>https://openai.com/index/teens-learn-and-plan</link>
-      <description>College Planner is coming to ChatGPT for Teens to help students manage college applications, alongside new flashcards, quizzes, and a teen AI council.</description>
+      <description>&lt;p&gt;College Planner is coming to ChatGPT for Teens to help students manage college applications, alongside new flashcards, quizzes, and a teen AI council.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/teens-learn-and-plan</guid>
       <category>Product</category>
       <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
@@ -132,7 +156,7 @@
     <item>
       <title>GPT-6 and Intelligent UI for everyone</title>
       <link>https://openai.com/index/gpt-6-for-everyone</link>
-      <description>GPT‑6 is rolling out globally in ChatGPT with Intelligent UI, delivering faster responses with visuals and interactive experiences you can explore and use directly.</description>
+      <description>&lt;p&gt;GPT‑6 is rolling out globally in ChatGPT with Intelligent UI, delivering faster responses with visuals and interactive experiences you can explore and use directly.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/gpt-6-for-everyone</guid>
       <category>Product</category>
       <pubDate>Wed, 07 Oct 2026 00:00:00 +0000</pubDate>
@@ -140,7 +164,7 @@
     <item>
       <title>Building advertising for the way people use AI</title>
       <link>https://openai.com/index/new-chatgpt-ads-format-and-measurement</link>
-      <description>OpenAI introduces a new visual ad format in ChatGPT and expands measurement tools, attribution partnerships, and brand suitability for advertisers.</description>
+      <description>&lt;p&gt;OpenAI introduces a new visual ad format in ChatGPT and expands measurement tools, attribution partnerships, and brand suitability for advertisers.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/new-chatgpt-ads-format-and-measurement</guid>
       <category>Product</category>
       <pubDate>Mon, 05 Oct 2026 10:00:00 +0000</pubDate>
@@ -148,7 +172,7 @@
     <item>
       <title>A model guide for the GPT-6 family</title>
       <link>https://openai.com/index/practical-guide-building-gpt-6</link>
-      <description>Learn how startups can choose GPT-6 models, tune reasoning effort, improve prompts and skills, coordinate tools, and prepare workflows for production.</description>
+      <description>&lt;p&gt;Learn how startups can choose GPT-6 models, tune reasoning effort, improve prompts and skills, coordinate tools, and prepare workflows for production.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/practical-guide-building-gpt-6</guid>
       <category>Product</category>
       <pubDate>Fri, 02 Oct 2026 16:15:00 +0000</pubDate>
@@ -156,7 +180,7 @@
     <item>
       <title>Introducing GPT-6.1 Sol</title>
       <link>https://openai.com/index/introducing-gpt-6-1-sol</link>
-      <description>Meet GPT-6.1 Sol: near-Astra intelligence for coding, computer use, and professional work at one-fifth of Astra’s standard API input and output token prices.</description>
+      <description>&lt;p&gt;Meet GPT-6.1 Sol: near-Astra intelligence for coding, computer use, and professional work at one-fifth of Astra’s standard API input and output token prices.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-1-sol</guid>
       <category>Product</category>
       <pubDate>Tue, 29 Sep 2026 17:00:00 +0000</pubDate>
@@ -164,7 +188,7 @@
     <item>
       <title>Introducing dots</title>
       <link>https://openai.com/index/introducing-dots</link>
-      <description>Dots by OpenAI are proactive assistants that can keep working across complex projects and everyday tasks. Learn how dots help you stay in control while work moves forward.</description>
+      <description>&lt;p&gt;Dots by OpenAI are proactive assistants that can keep working across complex projects and everyday tasks. Learn how dots help you stay in control while work moves forward.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-dots</guid>
       <category>Product</category>
       <pubDate>Tue, 29 Sep 2026 00:00:00 +0000</pubDate>
@@ -172,7 +196,7 @@
     <item>
       <title>ChatGPT Ads expands to Southeast Asia and Taiwan</title>
       <link>https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan</link>
-      <description>ChatGPT Ads is expanding to Southeast Asia and Taiwan, giving eligible businesses new ways to reach people across more than 60 countries.</description>
+      <description>&lt;p&gt;ChatGPT Ads is expanding to Southeast Asia and Taiwan, giving eligible businesses new ways to reach people across more than 60 countries.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan</guid>
       <category>Product</category>
       <pubDate>Wed, 23 Sep 2026 02:00:00 +0000</pubDate>
@@ -180,7 +204,7 @@
     <item>
       <title>Better prompt caching for GPT-6</title>
       <link>https://openai.com/index/better-prompt-caching-for-gpt-6</link>
-      <description>Learn how GPT-6 improves prompt caching with higher cache hit rates, new diagnostics, explicit breakpoints, and controls that reduce latency and costs.</description>
+      <description>&lt;p&gt;Learn how GPT-6 improves prompt caching with higher cache hit rates, new diagnostics, explicit breakpoints, and controls that reduce latency and costs.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/better-prompt-caching-for-gpt-6</guid>
       <category>Product</category>
       <pubDate>Tue, 22 Sep 2026 21:00:00 +0000</pubDate>
@@ -188,7 +212,7 @@
     <item>
       <title>Introducing GPT-6 Sol and Luna</title>
       <link>https://openai.com/index/introducing-gpt-6-sol-and-luna</link>
-      <description>Meet GPT-6 Sol and Luna, two models that bring frontier intelligence to everyday work with different balances of capability and cost.</description>
+      <description>&lt;p&gt;Meet GPT-6 Sol and Luna, two models that bring frontier intelligence to everyday work with different balances of capability and cost.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-gpt-6-sol-and-luna</guid>
       <category>Product</category>
       <pubDate>Tue, 22 Sep 2026 18:00:00 +0000</pubDate>
@@ -196,7 +220,7 @@
     <item>
       <title>Reimagining advertising with AI</title>
       <link>https://openai.com/index/reimagining-advertising-with-ai</link>
-      <description>Explore new AI-powered advertising experiences from OpenAI, including Sponsored Agents, tools for marketers, and integrations with HubSpot and Shopify.</description>
+      <description>&lt;p&gt;Explore new AI-powered advertising experiences from OpenAI, including Sponsored Agents, tools for marketers, and integrations with HubSpot and Shopify.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/reimagining-advertising-with-ai</guid>
       <category>Product</category>
       <pubDate>Wed, 16 Sep 2026 13:00:00 +0000</pubDate>
@@ -204,7 +228,7 @@
     <item>
       <title>How to connect AI usage to business value</title>
       <link>https://openai.com/index/how-to-connect-ai-usage-to-business-value</link>
-      <description>Learn how ChatGPT Work and Codex analytics help teams understand AI usage and spend, identify training needs, and connect adoption to business outcomes.</description>
+      <description>&lt;p&gt;Learn how ChatGPT Work and Codex analytics help teams understand AI usage and spend, identify training needs, and connect adoption to business outcomes.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/how-to-connect-ai-usage-to-business-value</guid>
       <category>Product</category>
       <pubDate>Wed, 16 Sep 2026 12:00:00 +0000</pubDate>
@@ -212,7 +236,7 @@
     <item>
       <title>Now everyone can put data to work</title>
       <link>https://openai.com/index/put-data-to-work</link>
-      <description>Meet the Data agent in ChatGPT Work. Connect company data, uncover insights, and build interactive dashboards with AI using natural language.</description>
+      <description>&lt;p&gt;Meet the Data agent in ChatGPT Work. Connect company data, uncover insights, and build interactive dashboards with AI using natural language.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/put-data-to-work</guid>
       <category>Product</category>
       <pubDate>Thu, 10 Sep 2026 15:00:00 +0000</pubDate>
@@ -220,31 +244,31 @@
     <item>
       <title>Introducing ChatGPT for Financial Services</title>
       <link>https://openai.com/index/introducing-chatgpt-financial-services</link>
-      <description>Introducing ChatGPT for Financial Services, combining built-in financial data and GPT-6 Astra for research, modeling, and client-ready materials.</description>
+      <description>&lt;p&gt;Introducing ChatGPT for Financial Services, combining built-in financial data and GPT-6 Astra for research, modeling, and client-ready materials.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-chatgpt-financial-services</guid>
       <category>Product</category>
       <pubDate>Thu, 10 Sep 2026 07:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Introducing the Agents API</title>
-      <link>https://openai.com/index/introducing-the-agents-api</link>
-      <description>Build and launch cloud agents with the Agents API, a managed service powered by the Codex harness for orchestration, long-running sessions, and tool use.</description>
-      <guid isPermaLink="false">https://openai.com/index/introducing-the-agents-api</guid>
+      <title>Build more natural voice experiences with GPT‑Live‑1 in the API</title>
+      <link>https://openai.com/index/introducing-gpt-live-1-in-the-api</link>
+      <description>&lt;p&gt;GPT‑Live‑1 brings natural, full-duplex voice conversations to the API, with stronger instruction following, custom voices, and telephony support.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/index/introducing-gpt-live-1-in-the-api</guid>
       <category>Product</category>
       <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Build more natural voice experiences with GPT‑Live‑1 in the API</title>
-      <link>https://openai.com/index/introducing-gpt-live-1-in-the-api</link>
-      <description>GPT‑Live‑1 brings natural, full-duplex voice conversations to the API, with stronger instruction following, custom voices, and telephony support.</description>
-      <guid isPermaLink="false">https://openai.com/index/introducing-gpt-live-1-in-the-api</guid>
+      <title>Introducing the Agents API</title>
+      <link>https://openai.com/index/introducing-the-agents-api</link>
+      <description>&lt;p&gt;Build and launch cloud agents with the Agents API, a managed service powered by the Codex harness for orchestration, long-running sessions, and tool use.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/index/introducing-the-agents-api</guid>
       <category>Product</category>
       <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>GPT-6 Astra: The next generation in intelligence for work</title>
       <link>https://openai.com/index/gpt-6-astra-next-generation-work</link>
-      <description>Meet GPT-6 Astra, OpenAI’s most capable model for business, with advanced reasoning, computer use, and stronger writing and design judgment.</description>
+      <description>&lt;p&gt;Meet GPT-6 Astra, OpenAI’s most capable model for business, with advanced reasoning, computer use, and stronger writing and design judgment.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/gpt-6-astra-next-generation-work</guid>
       <category>Product</category>
       <pubDate>Wed, 09 Sep 2026 11:00:00 +0000</pubDate>
@@ -252,7 +276,7 @@
     <item>
       <title>Introducing ChatGPT Images 2.5</title>
       <link>https://openai.com/index/introducing-chatgpt-images-2-5</link>
-      <description>ChatGPT Images 2.5 helps turn your ideas, sketches, and reference photos into more personalized, polished images that better reflect your ideas.</description>
+      <description>&lt;p&gt;ChatGPT Images 2.5 helps turn your ideas, sketches, and reference photos into more personalized, polished images that better reflect your ideas.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-chatgpt-images-2-5</guid>
       <category>Product</category>
       <pubDate>Tue, 08 Sep 2026 11:30:00 +0000</pubDate>
@@ -260,7 +284,7 @@
     <item>
       <title>Healthcare organizations can now connect EHR and additional industry data to ChatGPT</title>
       <link>https://openai.com/index/chatgpt-connects-health-records-and-healthcare-sources</link>
-      <description>ChatGPT can now connect to trusted healthcare data, helping clinicians securely access patient context, medical research, and more.</description>
+      <description>&lt;p&gt;ChatGPT can now connect to trusted healthcare data, helping clinicians securely access patient context, medical research, and more.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/chatgpt-connects-health-records-and-healthcare-sources</guid>
       <category>Product</category>
       <pubDate>Tue, 01 Sep 2026 12:00:00 +0000</pubDate>
@@ -268,31 +292,31 @@
     <item>
       <title>A milestone in expanding access to AI</title>
       <link>https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads</link>
-      <description>ChatGPT Ads reaches $1 billion in annualized revenue run rate and expands globally, supporting broader access to AI through free and affordable options.</description>
+      <description>&lt;p&gt;ChatGPT Ads reaches $1 billion in annualized revenue run rate and expands globally, supporting broader access to AI through free and affordable options.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads</guid>
       <category>Product</category>
       <pubDate>Mon, 31 Aug 2026 04:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Learning never stops: How AI makes learning continuous</title>
-      <link>https://openai.com/index/learning-never-stops</link>
-      <description>OpenAI’s new report explores how students and educators use ChatGPT to make learning more continuous, with support that extends beyond the classroom.</description>
-      <guid isPermaLink="false">https://openai.com/index/learning-never-stops</guid>
+      <title>Bringing ChatGPT for Teachers to more U.S. school districts</title>
+      <link>https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts</link>
+      <description>&lt;p&gt;ChatGPT for Teachers is expanding to 55 U.S. school systems, bringing secure AI tools, training, and support to over 100,000 more educators and staff.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts</guid>
       <category>Product</category>
       <pubDate>Wed, 26 Aug 2026 10:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Bringing ChatGPT for Teachers to more U.S. school districts</title>
-      <link>https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts</link>
-      <description>ChatGPT for Teachers is expanding to 55 U.S. school systems, bringing secure AI tools, training, and support to over 100,000 more educators and staff.</description>
-      <guid isPermaLink="false">https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts</guid>
+      <title>Learning never stops: How AI makes learning continuous</title>
+      <link>https://openai.com/index/learning-never-stops</link>
+      <description>&lt;p&gt;OpenAI’s new report explores how students and educators use ChatGPT to make learning more continuous, with support that extends beyond the classroom.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/index/learning-never-stops</guid>
       <category>Product</category>
       <pubDate>Wed, 26 Aug 2026 10:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Advancing price-performance for developers with GPT‑5.6 in Kiro</title>
       <link>https://openai.com/index/gpt-5-6-in-kiro</link>
-      <description>GPT‑5.6 is now available in Kiro, helping developers plan, build, review, and test software with better price-performance.</description>
+      <description>&lt;p&gt;GPT‑5.6 is now available in Kiro, helping developers plan, build, review, and test software with better price-performance.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/gpt-5-6-in-kiro</guid>
       <category>Product</category>
       <pubDate>Mon, 24 Aug 2026 12:00:00 +0000</pubDate>
@@ -300,7 +324,7 @@
     <item>
       <title>ChatGPT Ads expands across Europe</title>
       <link>https://openai.com/index/chatgpt-ads-expands-across-europe</link>
-      <description>ChatGPT Ads is expanding to 31 European markets. Learn how advertisers can reach people as they explore, compare options, and make decisions.</description>
+      <description>&lt;p&gt;ChatGPT Ads is expanding to 31 European markets. Learn how advertisers can reach people as they explore, compare options, and make decisions.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/chatgpt-ads-expands-across-europe</guid>
       <category>Product</category>
       <pubDate>Tue, 18 Aug 2026 22:00:00 +0000</pubDate>
@@ -308,7 +332,7 @@
     <item>
       <title>Introducing ChatGPT for Teens: Built for learning, backed by protections</title>
       <link>https://openai.com/index/chatgpt-for-teens</link>
-      <description>ChatGPT for Teens helps teens learn, think critically, and use AI with confidence, with stronger built-in protections, healthy-use features, and additional controls for parents.</description>
+      <description>&lt;p&gt;ChatGPT for Teens helps teens learn, think critically, and use AI with confidence, with stronger built-in protections, healthy-use features, and additional controls for parents.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/chatgpt-for-teens</guid>
       <category>Product</category>
       <pubDate>Tue, 18 Aug 2026 11:00:00 +0000</pubDate>
@@ -316,7 +340,7 @@
     <item>
       <title>Previewing Ultrafast mode: GPT-5.6 Sol at up to 14X the speed</title>
       <link>https://openai.com/index/previewing-ultrafast</link>
-      <description>Preview Ultrafast, a new OpenAI API service tier that runs GPT-5.6 Sol up to 14× faster. Powered by Cerebras, it delivers up to 750 output tokens per second.</description>
+      <description>&lt;p&gt;Preview Ultrafast, a new OpenAI API service tier that runs GPT-5.6 Sol up to 14× faster. Powered by Cerebras, it delivers up to 750 output tokens per second.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/previewing-ultrafast</guid>
       <category>Product</category>
       <pubDate>Thu, 13 Aug 2026 10:00:00 +0000</pubDate>
@@ -324,7 +348,7 @@
     <item>
       <title>Daybreak models are now available on AWS</title>
       <link>https://openai.com/index/daybreak-models-are-now-available-on-aws</link>
-      <description>OpenAI and AWS are making Daybreak cybersecurity capabilities available through Amazon Bedrock to support enterprise security workflows.</description>
+      <description>&lt;p&gt;OpenAI and AWS are making Daybreak cybersecurity capabilities available through Amazon Bedrock to support enterprise security workflows.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/daybreak-models-are-now-available-on-aws</guid>
       <category>Product</category>
       <pubDate>Tue, 11 Aug 2026 10:00:00 +0000</pubDate>
@@ -332,7 +356,7 @@
     <item>
       <title>Premium seats are coming to ChatGPT Business</title>
       <link>https://openai.com/index/premium-seats-chatgpt-business</link>
-      <description>Premium seats are now available on ChatGPT Business, with 5x more usage, no five-hour usage limit, and flexible seat options for every teammate.</description>
+      <description>&lt;p&gt;Premium seats are now available on ChatGPT Business, with 5x more usage, no five-hour usage limit, and flexible seat options for every teammate.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/premium-seats-chatgpt-business</guid>
       <category>Product</category>
       <pubDate>Mon, 10 Aug 2026 00:00:00 +0000</pubDate>
@@ -340,7 +364,7 @@
     <item>
       <title>Improving GPT‑5.6 Sol in ChatGPT—and expanding access to GPT-5.6 Luna for free users</title>
       <link>https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt</link>
-      <description>ChatGPT introduces improved GPT-5.6 Sol with better accuracy and consistency, plus expanded access for free users and unlimited everyday chats with GPT-5.6 Luna.</description>
+      <description>&lt;p&gt;ChatGPT introduces improved GPT-5.6 Sol with better accuracy and consistency, plus expanded access for free users and unlimited everyday chats with GPT-5.6 Luna.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt</guid>
       <category>Product</category>
       <pubDate>Thu, 06 Aug 2026 10:00:00 +0000</pubDate>
@@ -348,7 +372,7 @@
     <item>
       <title>New ways to learn and teach with ChatGPT Work and Codex</title>
       <link>https://openai.com/index/learn-teach-chatgpt-work-codex</link>
-      <description>Explore new education plugins for ChatGPT Work and Codex that help K–12 teachers, college educators, and students learn, teach, research, and build.</description>
+      <description>&lt;p&gt;Explore new education plugins for ChatGPT Work and Codex that help K–12 teachers, college educators, and students learn, teach, research, and build.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/learn-teach-chatgpt-work-codex</guid>
       <category>Product</category>
       <pubDate>Tue, 04 Aug 2026 00:00:00 +0000</pubDate>
@@ -356,7 +380,7 @@
     <item>
       <title>Advancing the price-performance frontier with GPT-5.6</title>
       <link>https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6</link>
-      <description>Explore lower GPT‑5.6 pricing for Luna and Terra—and how OpenAI’s more efficient models help enterprises deploy AI workflows at scale.</description>
+      <description>&lt;p&gt;Explore lower GPT‑5.6 pricing for Luna and Terra—and how OpenAI’s more efficient models help enterprises deploy AI workflows at scale.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6</guid>
       <category>Product</category>
       <pubDate>Thu, 30 Jul 2026 10:00:00 +0000</pubDate>
@@ -364,7 +388,7 @@
     <item>
       <title>Launching Health in ChatGPT</title>
       <link>https://openai.com/index/health-in-chatgpt</link>
-      <description>Health in ChatGPT now lets eligible U.S. users securely connect medical records and Apple Health to get more personalized insights and better understand their health.</description>
+      <description>&lt;p&gt;Health in ChatGPT now lets eligible U.S. users securely connect medical records and Apple Health to get more personalized insights and better understand their health.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/health-in-chatgpt</guid>
       <category>Product</category>
       <pubDate>Thu, 23 Jul 2026 00:00:00 +0000</pubDate>
@@ -372,7 +396,7 @@
     <item>
       <title>Introducing OpenAI Presence</title>
       <link>https://openai.com/index/introducing-openai-presence</link>
-      <description>Introducing OpenAI Presence, a proven enterprise AI agent platform that helps organizations deploy trusted voice and chat agents for customer and internal workflows.</description>
+      <description>&lt;p&gt;Introducing OpenAI Presence, a proven enterprise AI agent platform that helps organizations deploy trusted voice and chat agents for customer and internal workflows.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-openai-presence</guid>
       <category>Product</category>
       <pubDate>Wed, 22 Jul 2026 05:30:00 +0000</pubDate>
@@ -380,7 +404,7 @@
     <item>
       <title>GPT-5.6 is now the preferred model in Microsoft 365 Copilot</title>
       <link>https://openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot</link>
-      <description>Learn how GPT-5.6 powers Microsoft 365 Copilot with stronger AI capabilities across Word, Excel, PowerPoint, Chat, and Cowork for faster, higher-quality work.</description>
+      <description>&lt;p&gt;Learn how GPT-5.6 powers Microsoft 365 Copilot with stronger AI capabilities across Word, Excel, PowerPoint, Chat, and Cowork for faster, higher-quality work.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot</guid>
       <category>Product</category>
       <pubDate>Thu, 09 Jul 2026 13:00:00 +0000</pubDate>
@@ -388,7 +412,7 @@
     <item>
       <title>ChatGPT is now a partner for your most ambitious work</title>
       <link>https://openai.com/index/chatgpt-for-your-most-ambitious-work</link>
-      <description>ChatGPT Work is an agent that can take action across your apps and files, stay with a project for hours if needed, and turn a goal into finished work.</description>
+      <description>&lt;p&gt;ChatGPT Work is an agent that can take action across your apps and files, stay with a project for hours if needed, and turn a goal into finished work.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/chatgpt-for-your-most-ambitious-work</guid>
       <category>Product</category>
       <pubDate>Thu, 09 Jul 2026 10:00:00 +0000</pubDate>
@@ -396,7 +420,7 @@
     <item>
       <title>GPT-5.6: Frontier intelligence that scales with your ambition</title>
       <link>https://openai.com/index/gpt-5-6</link>
-      <description>More intelligence from every token, stronger performance per dollar, and more capability on demand for your hardest work.</description>
+      <description>&lt;p&gt;More intelligence from every token, stronger performance per dollar, and more capability on demand for your hardest work.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/gpt-5-6</guid>
       <category>Product</category>
       <pubDate>Thu, 09 Jul 2026 10:00:00 +0000</pubDate>
@@ -404,7 +428,7 @@
     <item>
       <title>Introducing GPT-Live</title>
       <link>https://openai.com/index/introducing-gpt-live</link>
-      <description>A new generation of voice models for natural human-AI interaction, now powering ChatGPT Voice.</description>
+      <description>&lt;p&gt;A new generation of voice models for natural human-AI interaction, now powering ChatGPT Voice.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-gpt-live</guid>
       <category>Product</category>
       <pubDate>Wed, 08 Jul 2026 00:00:00 +0000</pubDate>
@@ -412,7 +436,7 @@
     <item>
       <title>Previewing GPT-5.6 Sol: a next-generation model</title>
       <link>https://openai.com/index/previewing-gpt-5-6-sol</link>
-      <description>OpenAI previews GPT-5.6 Sol, a next-generation model with stronger capabilities in coding, science, and cybersecurity, paired with its most advanced safety stack.</description>
+      <description>&lt;p&gt;OpenAI previews GPT-5.6 Sol, a next-generation model with stronger capabilities in coding, science, and cybersecurity, paired with its most advanced safety stack.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/previewing-gpt-5-6-sol</guid>
       <category>Product</category>
       <pubDate>Fri, 26 Jun 2026 10:00:00 +0000</pubDate>
@@ -420,7 +444,7 @@
     <item>
       <title>New usage analytics and updated spend controls for enterprises</title>
       <link>https://openai.com/index/chatgpt-enterprise-spend-controls</link>
-      <description>OpenAI introduces new spend controls and usage analytics for ChatGPT Enterprise, helping organizations manage costs and scale AI with confidence.</description>
+      <description>&lt;p&gt;OpenAI introduces new spend controls and usage analytics for ChatGPT Enterprise, helping organizations manage costs and scale AI with confidence.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/chatgpt-enterprise-spend-controls</guid>
       <category>Product</category>
       <pubDate>Thu, 18 Jun 2026 17:00:00 +0000</pubDate>
@@ -428,7 +452,7 @@
     <item>
       <title>Improving health intelligence in ChatGPT</title>
       <link>https://openai.com/index/improving-health-intelligence-in-chatgpt</link>
-      <description>Learn how GPT-5.5 Instant improves ChatGPT’s health and wellness responses with stronger reasoning, better context, clearer communication, and physician-informed evaluations.</description>
+      <description>&lt;p&gt;Learn how GPT-5.5 Instant improves ChatGPT’s health and wellness responses with stronger reasoning, better context, clearer communication, and physician-informed evaluations.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/improving-health-intelligence-in-chatgpt</guid>
       <category>Product</category>
       <pubDate>Thu, 18 Jun 2026 11:00:00 +0000</pubDate>
@@ -436,7 +460,7 @@
     <item>
       <title>Introducing the OpenAI Partner Network</title>
       <link>https://openai.com/index/introducing-openai-partner-network</link>
-      <description>OpenAI launches the Partner Network, investing $150M to help global partners accelerate enterprise AI adoption, deployment, and transformation.</description>
+      <description>&lt;p&gt;OpenAI launches the Partner Network, investing $150M to help global partners accelerate enterprise AI adoption, deployment, and transformation.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-openai-partner-network</guid>
       <category>Product</category>
       <pubDate>Sun, 14 Jun 2026 17:00:00 +0000</pubDate>
@@ -444,7 +468,7 @@
     <item>
       <title>Introducing new capabilities to GPT-Rosalind</title>
       <link>https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind</link>
-      <description>GPT-Rosalind advances life sciences research with enhanced biological reasoning, medicinal chemistry expertise, genomics analysis, and experimental workflow capabilities.</description>
+      <description>&lt;p&gt;GPT-Rosalind advances life sciences research with enhanced biological reasoning, medicinal chemistry expertise, genomics analysis, and experimental workflow capabilities.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-new-capabilities-to-gpt-rosalind</guid>
       <category>Product</category>
       <pubDate>Wed, 03 Jun 2026 13:15:00 +0000</pubDate>
@@ -452,7 +476,7 @@
     <item>
       <title>Codex for every role, tool, and workflow</title>
       <link>https://openai.com/index/codex-for-every-role-tool-workflow</link>
-      <description>Discover new Codex plugins, sites, and annotations that help analysts, marketers, designers, investors, and other teams get more done with AI.</description>
+      <description>&lt;p&gt;Discover new Codex plugins, sites, and annotations that help analysts, marketers, designers, investors, and other teams get more done with AI.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/codex-for-every-role-tool-workflow</guid>
       <category>Product</category>
       <pubDate>Tue, 02 Jun 2026 09:00:00 +0000</pubDate>
@@ -460,7 +484,7 @@
     <item>
       <title>OpenAI frontier models and Codex are now available on AWS</title>
       <link>https://openai.com/index/openai-frontier-models-and-codex-are-now-available-on-aws</link>
-      <description>OpenAI frontier models and Codex are now generally available on AWS, giving enterprises a new path to build with OpenAI through the AWS environments, controls, and procurement workflows they already use. Customers can get started with OpenAI on AWS and move faster from evaluation to production.</description>
+      <description>&lt;p&gt;OpenAI frontier models and Codex are now generally available on AWS, giving enterprises a new path to build with OpenAI through the AWS environments, controls, and procurement workflows they already use. Customers can get started with OpenAI on AWS and move faster from evaluation to production.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/openai-frontier-models-and-codex-are-now-available-on-aws</guid>
       <category>Product</category>
       <pubDate>Mon, 01 Jun 2026 10:00:00 +0000</pubDate>
@@ -468,7 +492,7 @@
     <item>
       <title>Strengthening societal resilience with Rosalind Biodefense</title>
       <link>https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense</link>
-      <description>OpenAI launches Rosalind Biodefense, expanding trusted access to GPT-Rosalind for vetted developers and U.S. government partners advancing biodefense, public health, and pandemic preparedness through frontier AI.</description>
+      <description>&lt;p&gt;OpenAI launches Rosalind Biodefense, expanding trusted access to GPT-Rosalind for vetted developers and U.S. government partners advancing biodefense, public health, and pandemic preparedness through frontier AI.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense</guid>
       <category>Product</category>
       <pubDate>Fri, 29 May 2026 03:00:00 +0000</pubDate>
@@ -476,7 +500,7 @@
     <item>
       <title>A new personal finance experience in ChatGPT</title>
       <link>https://openai.com/index/personal-finance-chatgpt</link>
-      <description>Use ChatGPT for personal finance to connect your accounts, track spending and investments, manage subscriptions, create budgets, and plan financial goals.</description>
+      <description>&lt;p&gt;Use ChatGPT for personal finance to connect your accounts, track spending and investments, manage subscriptions, create budgets, and plan financial goals.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/personal-finance-chatgpt</guid>
       <category>Product</category>
       <pubDate>Fri, 15 May 2026 00:00:00 +0000</pubDate>
@@ -484,7 +508,7 @@
     <item>
       <title>Work with Codex from anywhere</title>
       <link>https://openai.com/index/work-with-codex-from-anywhere</link>
-      <description>Use Codex anywhere with the ChatGPT mobile app. Monitor, steer, and approve coding tasks in real time across devices and remote environments.</description>
+      <description>&lt;p&gt;Use Codex anywhere with the ChatGPT mobile app. Monitor, steer, and approve coding tasks in real time across devices and remote environments.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/work-with-codex-from-anywhere</guid>
       <category>Product</category>
       <pubDate>Thu, 14 May 2026 13:00:00 +0000</pubDate>
@@ -492,7 +516,7 @@
     <item>
       <title>Advancing voice intelligence with new models in the API</title>
       <link>https://openai.com/index/advancing-voice-intelligence-with-new-models-in-the-api</link>
-      <description>Explore new realtime voice models in the OpenAI API that can reason, translate, and transcribe speech, enabling more natural and intelligent voice experiences.</description>
+      <description>&lt;p&gt;Explore new realtime voice models in the OpenAI API that can reason, translate, and transcribe speech, enabling more natural and intelligent voice experiences.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/advancing-voice-intelligence-with-new-models-in-the-api</guid>
       <category>Product</category>
       <pubDate>Thu, 07 May 2026 10:00:00 +0000</pubDate>
@@ -500,7 +524,7 @@
     <item>
       <title>GPT-5.5 Instant: smarter, clearer, and more personalized</title>
       <link>https://openai.com/index/gpt-5-5-instant</link>
-      <description>GPT-5.5 Instant updates ChatGPT’s default model with smarter, more accurate answers, reduced hallucinations, and improved personalization controls.</description>
+      <description>&lt;p&gt;GPT-5.5 Instant updates ChatGPT’s default model with smarter, more accurate answers, reduced hallucinations, and improved personalization controls.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/gpt-5-5-instant</guid>
       <category>Product</category>
       <pubDate>Tue, 05 May 2026 10:00:00 +0000</pubDate>
@@ -508,7 +532,7 @@
     <item>
       <title>New ways to buy ChatGPT ads</title>
       <link>https://openai.com/index/new-ways-to-buy-chatgpt-ads</link>
-      <description>OpenAI expands ChatGPT ads with a beta self-serve Ads Manager, CPC bidding, and enhanced measurement tools—built to protect privacy and keep conversations separate from ads.</description>
+      <description>&lt;p&gt;OpenAI expands ChatGPT ads with a beta self-serve Ads Manager, CPC bidding, and enhanced measurement tools—built to protect privacy and keep conversations separate from ads.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/new-ways-to-buy-chatgpt-ads</guid>
       <category>Product</category>
       <pubDate>Tue, 05 May 2026 00:00:00 +0000</pubDate>
@@ -516,7 +540,7 @@
     <item>
       <title>Introducing Advanced Account Security</title>
       <link>https://openai.com/index/advanced-account-security</link>
-      <description>Introducing Advanced Account Security: phishing-resistant login, stronger recovery, and enhanced protections to safeguard sensitive data and prevent account takeover.</description>
+      <description>&lt;p&gt;Introducing Advanced Account Security: phishing-resistant login, stronger recovery, and enhanced protections to safeguard sensitive data and prevent account takeover.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/advanced-account-security</guid>
       <category>Product</category>
       <pubDate>Thu, 30 Apr 2026 00:00:00 +0000</pubDate>
@@ -524,7 +548,7 @@
     <item>
       <title>OpenAI models, Codex, and Managed Agents come to AWS</title>
       <link>https://openai.com/index/openai-on-aws</link>
-      <description>OpenAI GPT models, Codex, and Managed Agents are now available on AWS, enabling enterprises to build secure AI in their AWS environments.</description>
+      <description>&lt;p&gt;OpenAI GPT models, Codex, and Managed Agents are now available on AWS, enabling enterprises to build secure AI in their AWS environments.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/openai-on-aws</guid>
       <category>Product</category>
       <pubDate>Tue, 28 Apr 2026 00:00:00 +0000</pubDate>
@@ -532,7 +556,7 @@
     <item>
       <title>Introducing GPT-5.5</title>
       <link>https://openai.com/index/introducing-gpt-5-5</link>
-      <description>This post introduced GPT-5.5, a model built for complex tasks like coding, research, and data analysis across tools.</description>
+      <description>&lt;p&gt;This post introduced GPT-5.5, a model built for complex tasks like coding, research, and data analysis across tools.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-gpt-5-5</guid>
       <category>Product</category>
       <pubDate>Thu, 23 Apr 2026 11:00:00 +0000</pubDate>
@@ -540,7 +564,7 @@
     <item>
       <title>Making ChatGPT better for clinicians</title>
       <link>https://openai.com/index/making-chatgpt-better-for-clinicians</link>
-      <description>OpenAI makes ChatGPT for Clinicians free for verified U.S. physicians, nurse practitioners, and pharmacists, supporting clinical care, documentation, and research.</description>
+      <description>&lt;p&gt;OpenAI makes ChatGPT for Clinicians free for verified U.S. physicians, nurse practitioners, and pharmacists, supporting clinical care, documentation, and research.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/making-chatgpt-better-for-clinicians</guid>
       <category>Product</category>
       <pubDate>Wed, 22 Apr 2026 15:00:00 +0000</pubDate>
@@ -548,7 +572,7 @@
     <item>
       <title>Introducing workspace agents in ChatGPT</title>
       <link>https://openai.com/index/introducing-workspace-agents-in-chatgpt</link>
-      <description>Workspace agents in ChatGPT are Codex-powered agents that automate complex workflows, run in the cloud, and help teams scale work across tools securely.</description>
+      <description>&lt;p&gt;Workspace agents in ChatGPT are Codex-powered agents that automate complex workflows, run in the cloud, and help teams scale work across tools securely.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-workspace-agents-in-chatgpt</guid>
       <category>Product</category>
       <pubDate>Wed, 22 Apr 2026 10:00:00 +0000</pubDate>
@@ -556,7 +580,7 @@
     <item>
       <title>Introducing ChatGPT Images 2.0</title>
       <link>https://openai.com/index/introducing-chatgpt-images-2-0</link>
-      <description>This 2026 launch introduced ChatGPT Images 2.0, with improved text rendering, multilingual support, and visual reasoning. See what’s new in Images 2.5.</description>
+      <description>&lt;p&gt;This 2026 launch introduced ChatGPT Images 2.0, with improved text rendering, multilingual support, and visual reasoning. See what’s new in Images 2.5.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-chatgpt-images-2-0</guid>
       <category>Product</category>
       <pubDate>Tue, 21 Apr 2026 12:00:00 +0000</pubDate>
@@ -564,7 +588,7 @@
     <item>
       <title>Codex for (almost) everything</title>
       <link>https://openai.com/index/codex-for-almost-everything</link>
-      <description>The updated Codex app for macOS and Windows adds computer use, in-app browsing, image generation, memory, and plugins to accelerate developer workflows.</description>
+      <description>&lt;p&gt;The updated Codex app for macOS and Windows adds computer use, in-app browsing, image generation, memory, and plugins to accelerate developer workflows.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/codex-for-almost-everything</guid>
       <category>Product</category>
       <pubDate>Thu, 16 Apr 2026 10:00:00 +0000</pubDate>
@@ -572,7 +596,7 @@
     <item>
       <title>The next evolution of the Agents SDK</title>
       <link>https://openai.com/index/the-next-evolution-of-the-agents-sdk</link>
-      <description>OpenAI updates the Agents SDK with native sandbox execution and a model-native harness, helping developers build secure, long-running agents across files and tools.</description>
+      <description>&lt;p&gt;OpenAI updates the Agents SDK with native sandbox execution and a model-native harness, helping developers build secure, long-running agents across files and tools.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/the-next-evolution-of-the-agents-sdk</guid>
       <category>Product</category>
       <pubDate>Wed, 15 Apr 2026 10:00:00 +0000</pubDate>
@@ -580,7 +604,7 @@
     <item>
       <title>Codex now offers more flexible pricing for teams</title>
       <link>https://openai.com/index/codex-flexible-pricing-for-teams</link>
-      <description>Codex now includes pay-as-you-go pricing for ChatGPT Business and Enterprise, providing teams a more flexible option to start and scale adoption.</description>
+      <description>&lt;p&gt;Codex now includes pay-as-you-go pricing for ChatGPT Business and Enterprise, providing teams a more flexible option to start and scale adoption.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/codex-flexible-pricing-for-teams</guid>
       <category>Product</category>
       <pubDate>Thu, 02 Apr 2026 10:00:00 +0000</pubDate>
@@ -588,7 +612,7 @@
     <item>
       <title>Powering product discovery in ChatGPT</title>
       <link>https://openai.com/index/powering-product-discovery-in-chatgpt</link>
-      <description>ChatGPT introduces richer, visually immersive shopping powered by the Agentic Commerce Protocol, enabling product discovery, side-by-side comparisons, and merchant integration.</description>
+      <description>&lt;p&gt;ChatGPT introduces richer, visually immersive shopping powered by the Agentic Commerce Protocol, enabling product discovery, side-by-side comparisons, and merchant integration.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/powering-product-discovery-in-chatgpt</guid>
       <category>Product</category>
       <pubDate>Tue, 24 Mar 2026 09:00:00 +0000</pubDate>
@@ -596,7 +620,7 @@
     <item>
       <title>Why Codex Security Doesn’t Include a SAST Report</title>
       <link>https://openai.com/index/why-codex-security-doesnt-include-sast</link>
-      <description>A deep dive into why Codex Security doesn’t rely on traditional SAST, instead using AI-driven constraint reasoning and validation to find real vulnerabilities with fewer false positives.</description>
+      <description>&lt;p&gt;A deep dive into why Codex Security doesn’t rely on traditional SAST, instead using AI-driven constraint reasoning and validation to find real vulnerabilities with fewer false positives.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/why-codex-security-doesnt-include-sast</guid>
       <category>Product</category>
       <pubDate>Mon, 16 Mar 2026 00:00:00 +0000</pubDate>
@@ -604,7 +628,7 @@
     <item>
       <title>New ways to learn math and science in ChatGPT</title>
       <link>https://openai.com/index/new-ways-to-learn-math-and-science-in-chatgpt</link>
-      <description>ChatGPT introduces interactive visual explanations for math and science, helping students explore formulas, variables, and concepts in real time.</description>
+      <description>&lt;p&gt;ChatGPT introduces interactive visual explanations for math and science, helping students explore formulas, variables, and concepts in real time.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/new-ways-to-learn-math-and-science-in-chatgpt</guid>
       <category>Product</category>
       <pubDate>Tue, 10 Mar 2026 10:00:00 +0000</pubDate>
@@ -612,7 +636,7 @@
     <item>
       <title>Codex Security: now in research preview</title>
       <link>https://openai.com/index/codex-security-now-in-research-preview</link>
-      <description>Codex Security is an AI application security agent that analyzes project context to detect, validate, and patch complex vulnerabilities with higher confidence and less noise.</description>
+      <description>&lt;p&gt;Codex Security is an AI application security agent that analyzes project context to detect, validate, and patch complex vulnerabilities with higher confidence and less noise.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/codex-security-now-in-research-preview</guid>
       <category>Product</category>
       <pubDate>Fri, 06 Mar 2026 10:00:00 +0000</pubDate>
@@ -620,7 +644,7 @@
     <item>
       <title>Introducing GPT-5.4</title>
       <link>https://openai.com/index/introducing-gpt-5-4</link>
-      <description>Introducing GPT-5.4, OpenAI’s most most capable and efficient frontier model for professional work, with state-of-the-art coding, computer use, tool search, and 1M-token context.</description>
+      <description>&lt;p&gt;Introducing GPT-5.4, OpenAI’s most most capable and efficient frontier model for professional work, with state-of-the-art coding, computer use, tool search, and 1M-token context.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-gpt-5-4</guid>
       <category>Product</category>
       <pubDate>Thu, 05 Mar 2026 10:00:00 +0000</pubDate>
@@ -628,7 +652,7 @@
     <item>
       <title>Introducing ChatGPT for Excel and new financial data integrations</title>
       <link>https://openai.com/index/chatgpt-for-excel</link>
-      <description>OpenAI introduces ChatGPT for Excel and new financial app integrations, powered by GPT-5.4 to accelerate modeling, research, and analysis in regulated environments.</description>
+      <description>&lt;p&gt;OpenAI introduces ChatGPT for Excel and new financial app integrations, powered by GPT-5.4 to accelerate modeling, research, and analysis in regulated environments.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/chatgpt-for-excel</guid>
       <category>Product</category>
       <pubDate>Thu, 05 Mar 2026 00:00:00 +0000</pubDate>
@@ -644,7 +668,7 @@
     <item>
       <title>Introducing GPT-5.3-Codex-Spark</title>
       <link>https://openai.com/index/introducing-gpt-5-3-codex-spark</link>
-      <description>Introducing GPT-5.3-Codex-Spark—our first real-time coding model. 15x faster generation, 128k context, now in research preview for ChatGPT Pro users.</description>
+      <description>&lt;p&gt;Introducing GPT-5.3-Codex-Spark—our first real-time coding model. 15x faster generation, 128k context, now in research preview for ChatGPT Pro users.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-gpt-5-3-codex-spark</guid>
       <category>Product</category>
       <pubDate>Thu, 12 Feb 2026 10:00:00 +0000</pubDate>
@@ -652,7 +676,7 @@
     <item>
       <title>Introducing OpenAI Frontier</title>
       <link>https://openai.com/index/introducing-openai-frontier</link>
-      <description>OpenAI Frontier is an enterprise platform for building, deploying, and managing AI agents with shared context, onboarding, permissions, and governance.</description>
+      <description>&lt;p&gt;OpenAI Frontier is an enterprise platform for building, deploying, and managing AI agents with shared context, onboarding, permissions, and governance.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-openai-frontier</guid>
       <category>Product</category>
       <pubDate>Thu, 05 Feb 2026 06:00:00 +0000</pubDate>
@@ -660,7 +684,7 @@
     <item>
       <title>Introducing GPT-5.3-Codex</title>
       <link>https://openai.com/index/introducing-gpt-5-3-codex</link>
-      <description>GPT-5.3-Codex is a Codex-native agent that pairs frontier coding performance with general reasoning to support long-horizon, real-world technical work.</description>
+      <description>&lt;p&gt;GPT-5.3-Codex is a Codex-native agent that pairs frontier coding performance with general reasoning to support long-horizon, real-world technical work.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-gpt-5-3-codex</guid>
       <category>Product</category>
       <pubDate>Thu, 05 Feb 2026 00:00:00 +0000</pubDate>
@@ -668,7 +692,7 @@
     <item>
       <title>The Sora feed philosophy</title>
       <link>https://openai.com/index/sora-feed-philosophy</link>
-      <description>Discover the Sora feed philosophy—built to spark creativity, foster connections, and keep experiences safe with personalized recommendations, parental controls, and strong guardrails.</description>
+      <description>&lt;p&gt;Discover the Sora feed philosophy—built to spark creativity, foster connections, and keep experiences safe with personalized recommendations, parental controls, and strong guardrails.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/sora-feed-philosophy</guid>
       <category>Product</category>
       <pubDate>Tue, 03 Feb 2026 00:00:00 +0000</pubDate>
@@ -676,7 +700,7 @@
     <item>
       <title>Introducing the Codex app</title>
       <link>https://openai.com/index/introducing-the-codex-app</link>
-      <description>Introducing the Codex app for macOS—a command center for AI coding and software development with multiple agents, parallel workflows, and long-running tasks.</description>
+      <description>&lt;p&gt;Introducing the Codex app for macOS—a command center for AI coding and software development with multiple agents, parallel workflows, and long-running tasks.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-the-codex-app</guid>
       <category>Product</category>
       <pubDate>Mon, 02 Feb 2026 00:00:00 +0000</pubDate>
@@ -684,7 +708,7 @@
     <item>
       <title>Retiring GPT-4o, GPT-4.1, GPT-4.1 mini, and OpenAI o4-mini in ChatGPT</title>
       <link>https://openai.com/index/retiring-gpt-4o-and-older-models</link>
-      <description>On February 13, 2026, alongside the previously announced retirement⁠ of GPT‑5 (Instant, Thinking, and Pro), we will retire GPT‑4o, GPT‑4.1, GPT‑4.1 mini, and OpenAI o4-mini from ChatGPT. In the API, there are no changes at this time.</description>
+      <description>&lt;p&gt;On February 13, 2026, alongside the previously announced retirement⁠ of GPT‑5 (Instant, Thinking, and Pro), we will retire GPT‑4o, GPT‑4.1, GPT‑4.1 mini, and OpenAI o4-mini from ChatGPT. In the API, there are no changes at this time.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/retiring-gpt-4o-and-older-models</guid>
       <category>Product</category>
       <pubDate>Thu, 29 Jan 2026 00:00:00 +0000</pubDate>
@@ -692,7 +716,7 @@
     <item>
       <title>Introducing Prism</title>
       <link>https://openai.com/index/introducing-prism</link>
-      <description>Prism is a free LaTeX-native workspace with GPT-5.2 built in, helping researchers write, collaborate, and reason in one place.</description>
+      <description>&lt;p&gt;Prism is a free LaTeX-native workspace with GPT-5.2 built in, helping researchers write, collaborate, and reason in one place.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-prism</guid>
       <category>Product</category>
       <pubDate>Tue, 27 Jan 2026 00:00:00 +0000</pubDate>
@@ -700,7 +724,7 @@
     <item>
       <title>Introducing ChatGPT Go, now available worldwide</title>
       <link>https://openai.com/index/introducing-chatgpt-go</link>
-      <description>ChatGPT Go is now available worldwide, offering expanded access to GPT-5.2 Instant, higher usage limits, and longer memory—making advanced AI more affordable globally.</description>
+      <description>&lt;p&gt;ChatGPT Go is now available worldwide, offering expanded access to GPT-5.2 Instant, higher usage limits, and longer memory—making advanced AI more affordable globally.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-chatgpt-go</guid>
       <category>Product</category>
       <pubDate>Fri, 16 Jan 2026 00:00:00 +0000</pubDate>
@@ -708,7 +732,7 @@
     <item>
       <title>OpenAI for Healthcare</title>
       <link>https://openai.com/index/openai-for-healthcare</link>
-      <description>OpenAI for Healthcare enables secure, enterprise-grade AI that supports HIPAA compliance—reducing administrative burden and supporting clinical workflows.</description>
+      <description>&lt;p&gt;OpenAI for Healthcare enables secure, enterprise-grade AI that supports HIPAA compliance—reducing administrative burden and supporting clinical workflows.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/openai-for-healthcare</guid>
       <category>Product</category>
       <pubDate>Thu, 08 Jan 2026 12:00:00 +0000</pubDate>
@@ -716,7 +740,7 @@
     <item>
       <title>Introducing ChatGPT Health</title>
       <link>https://openai.com/index/introducing-chatgpt-health</link>
-      <description>ChatGPT Health is a dedicated experience that securely connects your health data and apps, with privacy protections and a physician-informed design.</description>
+      <description>&lt;p&gt;ChatGPT Health is a dedicated experience that securely connects your health data and apps, with privacy protections and a physician-informed design.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-chatgpt-health</guid>
       <category>Product</category>
       <pubDate>Wed, 07 Jan 2026 00:00:00 +0000</pubDate>
@@ -724,7 +748,7 @@
     <item>
       <title>Introducing GPT-5.2-Codex</title>
       <link>https://openai.com/index/introducing-gpt-5-2-codex</link>
-      <description>GPT-5.2-Codex is OpenAI’s most advanced coding model, offering long-horizon reasoning, large-scale code transformations, and enhanced cybersecurity capabilities.</description>
+      <description>&lt;p&gt;GPT-5.2-Codex is OpenAI’s most advanced coding model, offering long-horizon reasoning, large-scale code transformations, and enhanced cybersecurity capabilities.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-gpt-5-2-codex</guid>
       <category>Product</category>
       <pubDate>Thu, 18 Dec 2025 00:00:00 +0000</pubDate>
@@ -732,7 +756,7 @@
     <item>
       <title>Developers can now submit apps to ChatGPT</title>
       <link>https://openai.com/index/developers-can-now-submit-apps-to-chatgpt</link>
-      <description>Developers can now submit apps for review and publication in ChatGPT, with approved apps appearing in a new in-product directory for easy discovery. Updated tools, guidelines, and the Apps SDK help developers build powerful chat-native experiences that bring real-world actions into ChatGPT.</description>
+      <description>&lt;p&gt;Developers can now submit apps for review and publication in ChatGPT, with approved apps appearing in a new in-product directory for easy discovery. Updated tools, guidelines, and the Apps SDK help developers build powerful chat-native experiences that bring real-world actions into ChatGPT.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/developers-can-now-submit-apps-to-chatgpt</guid>
       <category>Product</category>
       <pubDate>Wed, 17 Dec 2025 00:00:00 +0000</pubDate>
@@ -740,7 +764,7 @@
     <item>
       <title>Introducing ChatGPT Images and GPT‑Image‑1.5</title>
       <link>https://openai.com/index/new-chatgpt-images-is-here</link>
-      <description>This 2025 launch introduced a faster ChatGPT Images experience and GPT‑Image‑1.5 in the API. Explore the latest ChatGPT Images 2.5.</description>
+      <description>&lt;p&gt;This 2025 launch introduced a faster ChatGPT Images experience and GPT‑Image‑1.5 in the API. Explore the latest ChatGPT Images 2.5.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/new-chatgpt-images-is-here</guid>
       <category>Product</category>
       <pubDate>Tue, 16 Dec 2025 00:00:00 +0000</pubDate>
@@ -748,7 +772,7 @@
     <item>
       <title>The Walt Disney Company and OpenAI reach landmark agreement to bring beloved characters to Sora</title>
       <link>https://openai.com/index/disney-sora-agreement</link>
-      <description>Disney and OpenAI have reached an agreement to bring more than 200 Disney, Marvel, Pixar and Star Wars characters to Sora for fan-inspired short videos. The agreement emphasizes responsible AI in entertainment and includes Disney’s company-wide use of ChatGPT Enterprise and the OpenAI API.</description>
+      <description>&lt;p&gt;Disney and OpenAI have reached an agreement to bring more than 200 Disney, Marvel, Pixar and Star Wars characters to Sora for fan-inspired short videos. The agreement emphasizes responsible AI in entertainment and includes Disney’s company-wide use of ChatGPT Enterprise and the OpenAI API.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/disney-sora-agreement</guid>
       <category>Product</category>
       <pubDate>Thu, 11 Dec 2025 00:00:00 +0000</pubDate>
@@ -756,7 +780,7 @@
     <item>
       <title>Introducing GPT-5.2</title>
       <link>https://openai.com/index/introducing-gpt-5-2</link>
-      <description>GPT-5.2 is our most advanced frontier model for everyday professional work, with state-of-the-art reasoning, long-context understanding, coding, and vision. Use it in ChatGPT and the OpenAI API to power faster, more reliable agentic workflows.</description>
+      <description>&lt;p&gt;GPT-5.2 is our most advanced frontier model for everyday professional work, with state-of-the-art reasoning, long-context understanding, coding, and vision. Use it in ChatGPT and the OpenAI API to power faster, more reliable agentic workflows.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-gpt-5-2</guid>
       <category>Product</category>
       <pubDate>Thu, 11 Dec 2025 00:00:00 +0000</pubDate>
@@ -764,7 +788,7 @@
     <item>
       <title>Expanding data residency access to business customers worldwide</title>
       <link>https://openai.com/index/expanding-data-residency-access-to-business-customers-worldwide</link>
-      <description>OpenAI expands data residency for ChatGPT Enterprise, ChatGPT Edu, and the API Platform, enabling eligible customers to store data at rest in-region.</description>
+      <description>&lt;p&gt;OpenAI expands data residency for ChatGPT Enterprise, ChatGPT Edu, and the API Platform, enabling eligible customers to store data at rest in-region.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/expanding-data-residency-access-to-business-customers-worldwide</guid>
       <category>Product</category>
       <pubDate>Tue, 25 Nov 2025 22:00:00 +0000</pubDate>
@@ -772,7 +796,7 @@
     <item>
       <title>Introducing shopping research in ChatGPT</title>
       <link>https://openai.com/index/chatgpt-shopping-research</link>
-      <description>Shopping research in ChatGPT helps you explore, compare, and discover products with personalized buyer’s guides that simplify decision-making</description>
+      <description>&lt;p&gt;Shopping research in ChatGPT helps you explore, compare, and discover products with personalized buyer’s guides that simplify decision-making&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/chatgpt-shopping-research</guid>
       <category>Product</category>
       <pubDate>Mon, 24 Nov 2025 00:00:00 +0000</pubDate>
@@ -780,7 +804,7 @@
     <item>
       <title>Building more with GPT-5.1-Codex-Max</title>
       <link>https://openai.com/index/gpt-5-1-codex-max</link>
-      <description>Introducing GPT-5.1-Codex-Max, a faster, more intelligent agentic coding model for Codex. The model is designed for long-running, project-scale work with enhanced reasoning and token efficiency.</description>
+      <description>&lt;p&gt;Introducing GPT-5.1-Codex-Max, a faster, more intelligent agentic coding model for Codex. The model is designed for long-running, project-scale work with enhanced reasoning and token efficiency.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/gpt-5-1-codex-max</guid>
       <category>Product</category>
       <pubDate>Wed, 19 Nov 2025 00:00:00 +0000</pubDate>
@@ -788,7 +812,7 @@
     <item>
       <title>A free version of ChatGPT built for teachers</title>
       <link>https://openai.com/index/chatgpt-for-teachers</link>
-      <description>ChatGPT for Teachers is a secure workspace with education‑grade privacy and admin controls. Free for verified U.S. K–12 educators through June 2027.</description>
+      <description>&lt;p&gt;ChatGPT for Teachers is a secure workspace with education‑grade privacy and admin controls. Free for verified U.S. K–12 educators through June 2027.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/chatgpt-for-teachers</guid>
       <category>Product</category>
       <pubDate>Wed, 19 Nov 2025 00:00:00 +0000</pubDate>
@@ -796,7 +820,7 @@
     <item>
       <title>Introducing GPT-5.1 for developers</title>
       <link>https://openai.com/index/gpt-5-1-for-developers</link>
-      <description>GPT-5.1 is now available in the API, bringing faster adaptive reasoning, extended prompt caching, improved coding performance, and new apply_patch and shell tools.</description>
+      <description>&lt;p&gt;GPT-5.1 is now available in the API, bringing faster adaptive reasoning, extended prompt caching, improved coding performance, and new apply_patch and shell tools.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/gpt-5-1-for-developers</guid>
       <category>Product</category>
       <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
@@ -804,7 +828,7 @@
     <item>
       <title>Introducing group chats in ChatGPT</title>
       <link>https://openai.com/index/group-chats-in-chatgpt</link>
-      <description>Collaborate with others, and ChatGPT, in the same conversation.</description>
+      <description>&lt;p&gt;Collaborate with others, and ChatGPT, in the same conversation.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/group-chats-in-chatgpt</guid>
       <category>Product</category>
       <pubDate>Thu, 13 Nov 2025 00:00:00 +0000</pubDate>
@@ -812,7 +836,7 @@
     <item>
       <title>GPT-5.1: A smarter, more conversational ChatGPT</title>
       <link>https://openai.com/index/gpt-5-1</link>
-      <description>We’re upgrading the GPT-5 series with warmer, more capable models and new ways to customize ChatGPT’s tone and style. GPT-5.1 starts rolling out today to paid users.</description>
+      <description>&lt;p&gt;We’re upgrading the GPT-5 series with warmer, more capable models and new ways to customize ChatGPT’s tone and style. GPT-5.1 starts rolling out today to paid users.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/gpt-5-1</guid>
       <category>Product</category>
       <pubDate>Wed, 12 Nov 2025 00:00:00 +0000</pubDate>
@@ -820,7 +844,7 @@
     <item>
       <title>Introducing gpt-oss-safeguard</title>
       <link>https://openai.com/index/introducing-gpt-oss-safeguard</link>
-      <description>OpenAI introduces gpt-oss-safeguard—open-weight reasoning models for safety classification that let developers apply and iterate on custom policies.</description>
+      <description>&lt;p&gt;OpenAI introduces gpt-oss-safeguard—open-weight reasoning models for safety classification that let developers apply and iterate on custom policies.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-gpt-oss-safeguard</guid>
       <category>Product</category>
       <pubDate>Wed, 29 Oct 2025 00:00:00 +0000</pubDate>
@@ -828,7 +852,7 @@
     <item>
       <title>Work smarter with your company knowledge in ChatGPT</title>
       <link>https://openai.com/index/introducing-company-knowledge</link>
-      <description>Company knowledge brings context from your apps into ChatGPT for answers specific to your business, with clear citations, security, privacy, and admin controls. Available now for Business, Enterprise, and Edu users.</description>
+      <description>&lt;p&gt;Company knowledge brings context from your apps into ChatGPT for answers specific to your business, with clear citations, security, privacy, and admin controls. Available now for Business, Enterprise, and Edu users.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-company-knowledge</guid>
       <category>Product</category>
       <pubDate>Thu, 23 Oct 2025 00:00:00 +0000</pubDate>
@@ -836,7 +860,7 @@
     <item>
       <title>Continue your ChatGPT experience beyond WhatsApp</title>
       <link>https://openai.com/index/chatgpt-whatsapp-transition</link>
-      <description>ChatGPT will no longer be available on WhatsApp after January 15, 2026. Learn how to link your ChatGPT account and continue your conversations across devices.</description>
+      <description>&lt;p&gt;ChatGPT will no longer be available on WhatsApp after January 15, 2026. Learn how to link your ChatGPT account and continue your conversations across devices.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/chatgpt-whatsapp-transition</guid>
       <category>Product</category>
       <pubDate>Tue, 21 Oct 2025 17:00:00 +0000</pubDate>
@@ -844,7 +868,7 @@
     <item>
       <title>Introducing ChatGPT Atlas, the browser with ChatGPT built in</title>
       <link>https://openai.com/index/introducing-chatgpt-atlas</link>
-      <description>This post introduced ChatGPT Atlas, a browser with ChatGPT built in. Atlas has since been deprecated.</description>
+      <description>&lt;p&gt;This post introduced ChatGPT Atlas, a browser with ChatGPT built in. Atlas has since been deprecated.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-chatgpt-atlas</guid>
       <category>Product</category>
       <pubDate>Tue, 21 Oct 2025 00:00:00 +0000</pubDate>
@@ -852,7 +876,7 @@
     <item>
       <title>Codex is now generally available</title>
       <link>https://openai.com/index/codex-now-generally-available</link>
-      <description>OpenAI Codex is now generally available with powerful new features for developers: a Slack integration, Codex SDK, and admin tools like usage dashboards and workspace management—making Codex easier to use and manage at scale.</description>
+      <description>&lt;p&gt;OpenAI Codex is now generally available with powerful new features for developers: a Slack integration, Codex SDK, and admin tools like usage dashboards and workspace management—making Codex easier to use and manage at scale.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/codex-now-generally-available</guid>
       <category>Product</category>
       <pubDate>Mon, 06 Oct 2025 10:50:00 +0000</pubDate>
@@ -860,7 +884,7 @@
     <item>
       <title>Introducing apps in ChatGPT and the new Apps SDK</title>
       <link>https://openai.com/index/introducing-apps-in-chatgpt</link>
-      <description>We’re introducing a new generation of apps you can chat with, right inside ChatGPT. Developers can start building them today with the new Apps SDK, available in preview.</description>
+      <description>&lt;p&gt;We’re introducing a new generation of apps you can chat with, right inside ChatGPT. Developers can start building them today with the new Apps SDK, available in preview.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-apps-in-chatgpt</guid>
       <category>Product</category>
       <pubDate>Mon, 06 Oct 2025 10:00:00 +0000</pubDate>
@@ -868,7 +892,7 @@
     <item>
       <title>Introducing AgentKit, new Evals, and RFT for agents</title>
       <link>https://openai.com/index/introducing-agentkit</link>
-      <description>Today, we’re releasing  new tools to help developers go from prototype to production faster: AgentKit, expanded evals capabilities, and reinforcement fine-tuning for agents.</description>
+      <description>&lt;p&gt;Today, we’re releasing  new tools to help developers go from prototype to production faster: AgentKit, expanded evals capabilities, and reinforcement fine-tuning for agents.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-agentkit</guid>
       <category>Product</category>
       <pubDate>Mon, 06 Oct 2025 00:00:00 +0000</pubDate>
@@ -876,7 +900,7 @@
     <item>
       <title>Introducing parental controls</title>
       <link>https://openai.com/index/introducing-parental-controls</link>
-      <description>We’re rolling out parental controls and a new parent resource page to help families guide how ChatGPT works in their homes.</description>
+      <description>&lt;p&gt;We’re rolling out parental controls and a new parent resource page to help families guide how ChatGPT works in their homes. &lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-parental-controls</guid>
       <category>Product</category>
       <pubDate>Mon, 29 Sep 2025 03:00:00 +0000</pubDate>
@@ -884,7 +908,7 @@
     <item>
       <title>Buy it in ChatGPT: Instant Checkout and the Agentic Commerce Protocol</title>
       <link>https://openai.com/index/buy-it-in-chatgpt</link>
-      <description>We’re taking first steps toward agentic commerce in ChatGPT with new ways for people, AI agents, and businesses to shop together.</description>
+      <description>&lt;p&gt;We’re taking first steps toward agentic commerce in ChatGPT with new ways for people, AI agents, and businesses to shop together.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/buy-it-in-chatgpt</guid>
       <category>Product</category>
       <pubDate>Mon, 29 Sep 2025 00:00:00 +0000</pubDate>
@@ -892,7 +916,7 @@
     <item>
       <title>More ways to work with your team and tools in ChatGPT</title>
       <link>https://openai.com/index/more-ways-to-work-with-your-team</link>
-      <description>New shared projects, smarter connectors, and compliance and security updates help teams get more done.</description>
+      <description>&lt;p&gt;New shared projects, smarter connectors, and compliance and security updates help teams get more done.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/more-ways-to-work-with-your-team</guid>
       <category>Product</category>
       <pubDate>Thu, 25 Sep 2025 11:00:00 +0000</pubDate>
@@ -900,7 +924,7 @@
     <item>
       <title>Introducing ChatGPT Pulse</title>
       <link>https://openai.com/index/introducing-chatgpt-pulse</link>
-      <description>Today we’re releasing a preview of ChatGPT Pulse to Pro users on mobile. Pulse is a new experience where ChatGPT proactively does research to deliver personalized updates based on your chats, feedback, and connected apps like your calendar.</description>
+      <description>&lt;p&gt;Today we’re releasing a preview of ChatGPT Pulse to Pro users on mobile. Pulse is a new experience where ChatGPT proactively does research to deliver personalized updates based on your chats, feedback, and connected apps like your calendar. &lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-chatgpt-pulse</guid>
       <category>Product</category>
       <pubDate>Thu, 25 Sep 2025 00:00:00 +0000</pubDate>
@@ -908,31 +932,31 @@
     <item>
       <title>Introducing gpt-realtime and Realtime API updates</title>
       <link>https://openai.com/index/introducing-gpt-realtime</link>
-      <description>We’re releasing a more advanced speech-to-speech model and new API capabilities including MCP server support, image input, and SIP phone calling support.</description>
+      <description>&lt;p&gt;We’re releasing a more advanced speech-to-speech model and new API capabilities including MCP server support, image input, and SIP phone calling support.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-gpt-realtime</guid>
       <category>Product</category>
       <pubDate>Thu, 28 Aug 2025 10:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>GPT-5 and the new era of work</title>
-      <link>https://openai.com/index/gpt-5-new-era-of-work</link>
-      <description>GPT-5 is OpenAI’s most advanced model—transforming enterprise AI, automation, and workforce productivity in the new era of intelligent work.</description>
-      <guid isPermaLink="false">https://openai.com/index/gpt-5-new-era-of-work</guid>
+      <title>Introducing GPT-5 for developers</title>
+      <link>https://openai.com/index/introducing-gpt-5-for-developers</link>
+      <description>&lt;p&gt;Introducing GPT-5 in our API platform—offering high reasoning performance, new controls for devs, and best-in-class results on real coding tasks.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/index/introducing-gpt-5-for-developers</guid>
       <category>Product</category>
       <pubDate>Thu, 07 Aug 2025 10:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Introducing GPT-5 for developers</title>
-      <link>https://openai.com/index/introducing-gpt-5-for-developers</link>
-      <description>Introducing GPT-5 in our API platform—offering high reasoning performance, new controls for devs, and best-in-class results on real coding tasks.</description>
-      <guid isPermaLink="false">https://openai.com/index/introducing-gpt-5-for-developers</guid>
+      <title>GPT-5 and the new era of work</title>
+      <link>https://openai.com/index/gpt-5-new-era-of-work</link>
+      <description>&lt;p&gt;GPT-5 is OpenAI’s most advanced model—transforming enterprise AI, automation, and workforce productivity in the new era of intelligent work.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/index/gpt-5-new-era-of-work</guid>
       <category>Product</category>
       <pubDate>Thu, 07 Aug 2025 10:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Introducing study mode in ChatGPT</title>
       <link>https://openai.com/index/chatgpt-study-mode</link>
-      <description>Introducing study mode in ChatGPT, a new learning experience that helps you work through problems step by step, guiding students with questions, scaffolding, and feedback for deeper learning.</description>
+      <description>&lt;p&gt;Introducing study mode in ChatGPT, a new learning experience that helps you work through problems step by step, guiding students with questions, scaffolding, and feedback for deeper learning.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/chatgpt-study-mode</guid>
       <category>Product</category>
       <pubDate>Tue, 29 Jul 2025 10:00:00 +0000</pubDate>
@@ -940,7 +964,7 @@
     <item>
       <title>Introducing ChatGPT agent</title>
       <link>https://openai.com/index/introducing-chatgpt-agent</link>
-      <description>Introducing ChatGPT agent: it thinks and acts, using tools to complete tasks like research, bookings, and slideshows—all with your guidance.</description>
+      <description>&lt;p&gt;Introducing ChatGPT agent: it thinks and acts, using tools to complete tasks like research, bookings, and slideshows—all with your guidance.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-chatgpt-agent</guid>
       <category>Product</category>
       <pubDate>Thu, 17 Jul 2025 10:00:00 +0000</pubDate>
@@ -956,7 +980,7 @@
     <item>
       <title>Introducing data residency in Asia</title>
       <link>https://openai.com/index/introducing-data-residency-in-asia</link>
-      <description>Data residency builds on OpenAI’s enterprise-grade data privacy, security, and compliance programs supporting customers worldwide.</description>
+      <description>&lt;p&gt;Data residency builds on OpenAI’s enterprise-grade data privacy, security, and compliance programs supporting customers worldwide.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-data-residency-in-asia</guid>
       <category>Product</category>
       <pubDate>Wed, 07 May 2025 18:00:00 +0000</pubDate>
@@ -964,7 +988,7 @@
     <item>
       <title>Expanding on what we missed with sycophancy</title>
       <link>https://openai.com/index/expanding-on-sycophancy</link>
-      <description>A deeper dive on our findings, what went wrong, and future changes we’re making.</description>
+      <description>&lt;p&gt;A deeper dive on our findings, what went wrong, and future changes we’re making.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/expanding-on-sycophancy</guid>
       <category>Product</category>
       <pubDate>Fri, 02 May 2025 08:00:00 +0000</pubDate>
@@ -972,7 +996,7 @@
     <item>
       <title>Sycophancy in GPT-4o: what happened and what we’re doing about it</title>
       <link>https://openai.com/index/sycophancy-in-gpt-4o</link>
-      <description>We have rolled back last week’s GPT‑4o update in ChatGPT so people are now using an earlier version with more balanced behavior. The update we removed was overly flattering or agreeable—often described as sycophantic.</description>
+      <description>&lt;p&gt;We have rolled back last week’s GPT‑4o update in ChatGPT so people are now using an earlier version with more balanced behavior. The update we removed was overly flattering or agreeable—often described as sycophantic.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/sycophancy-in-gpt-4o</guid>
       <category>Product</category>
       <pubDate>Tue, 29 Apr 2025 18:00:00 +0000</pubDate>
@@ -980,7 +1004,7 @@
     <item>
       <title>Introducing our latest image generation model in the API</title>
       <link>https://openai.com/index/image-generation-api</link>
-      <description>Our latest image generation model is now available in the API via ‘gpt-image-1’—enabling developers and businesses to build professional-grade, customizable visuals directly into their own tools and platforms.</description>
+      <description>&lt;p&gt;Our latest image generation model is now available in the API via ‘gpt-image-1’—enabling developers and businesses to build professional-grade, customizable visuals directly into their own tools and platforms.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/image-generation-api</guid>
       <category>Product</category>
       <pubDate>Wed, 23 Apr 2025 10:00:00 +0000</pubDate>
@@ -988,7 +1012,7 @@
     <item>
       <title>Introducing GPT-4.1 in the API</title>
       <link>https://openai.com/index/gpt-4-1</link>
-      <description>Introducing GPT-4.1 in the API—a new family of models with across-the-board improvements, including major gains in coding, instruction following, and long-context understanding. We’re also releasing our first nano model. Available to developers worldwide starting today.</description>
+      <description>&lt;p&gt;Introducing GPT-4.1 in the API—a new family of models with across-the-board improvements, including major gains in coding, instruction following, and long-context understanding. We’re also releasing our first nano model. Available to developers worldwide starting today.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/gpt-4-1</guid>
       <category>Product</category>
       <pubDate>Mon, 14 Apr 2025 10:00:00 +0000</pubDate>
@@ -996,7 +1020,7 @@
     <item>
       <title>Introducing 4o Image Generation</title>
       <link>https://openai.com/index/introducing-4o-image-generation</link>
-      <description>This 2025 launch introduced native image generation in GPT‑4o, including stronger text rendering and instruction following. Explore ChatGPT Images 2.5.</description>
+      <description>&lt;p&gt;This 2025 launch introduced native image generation in GPT‑4o, including stronger text rendering and instruction following. Explore ChatGPT Images 2.5.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-4o-image-generation</guid>
       <category>Product</category>
       <pubDate>Tue, 25 Mar 2025 11:05:00 +0000</pubDate>
@@ -1012,7 +1036,7 @@
     <item>
       <title>Introducing data residency in Europe</title>
       <link>https://openai.com/index/introducing-data-residency-in-europe</link>
-      <description>Data residency builds on OpenAI’s enterprise-grade data privacy, security, and compliance programs supporting customers worldwide.</description>
+      <description>&lt;p&gt;Data residency builds on OpenAI’s enterprise-grade data privacy, security, and compliance programs supporting customers worldwide.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-data-residency-in-europe</guid>
       <category>Product</category>
       <pubDate>Wed, 05 Feb 2025 22:00:00 +0000</pubDate>
@@ -1028,7 +1052,7 @@
     <item>
       <title>OpenAI o1 and new tools for developers</title>
       <link>https://openai.com/index/o1-and-new-tools-for-developers</link>
-      <description>Introducing OpenAI o1, Realtime API improvements, a new fine-tuning method and more for developers.</description>
+      <description>&lt;p&gt;Introducing OpenAI o1, Realtime API improvements, a new fine-tuning method and more for developers.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/o1-and-new-tools-for-developers</guid>
       <category>Product</category>
       <pubDate>Tue, 17 Dec 2024 00:00:00 +0000</pubDate>
@@ -1036,7 +1060,7 @@
     <item>
       <title>Sora is here</title>
       <link>https://openai.com/index/sora-is-here</link>
-      <description>Our video generation model, Sora, is now available to use at sora.com. Users can generate videos up to 1080p resolution, up to 20 sec long, and in widescreen, vertical or square aspect ratios. You can bring your own assets to extend, remix, and blend, or generate entirely new content from text.</description>
+      <description>&lt;p&gt;Our video generation model, Sora, is now available to use at sora.com. Users can generate videos up to 1080p resolution, up to 20 sec long, and in widescreen, vertical or square aspect ratios. You can bring your own assets to extend, remix, and blend, or generate entirely new content from text.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/sora-is-here</guid>
       <category>Product</category>
       <pubDate>Mon, 09 Dec 2024 10:00:00 +0000</pubDate>
@@ -1044,7 +1068,7 @@
     <item>
       <title>Introducing ChatGPT Pro</title>
       <link>https://openai.com/index/introducing-chatgpt-pro</link>
-      <description>Broadening usage of frontier AI</description>
+      <description>&lt;p&gt;Broadening usage of frontier AI&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-chatgpt-pro</guid>
       <category>Product</category>
       <pubDate>Thu, 05 Dec 2024 10:30:00 +0000</pubDate>
@@ -1052,7 +1076,7 @@
     <item>
       <title>Introducing ChatGPT search</title>
       <link>https://openai.com/index/introducing-chatgpt-search</link>
-      <description>Get fast, timely answers with links to relevant web sources</description>
+      <description>&lt;p&gt;Get fast, timely answers with links to relevant web sources&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-chatgpt-search</guid>
       <category>Product</category>
       <pubDate>Thu, 31 Oct 2024 10:00:00 +0000</pubDate>
@@ -1060,7 +1084,7 @@
     <item>
       <title>Introducing canvas, a new way to write and code with ChatGPT.</title>
       <link>https://openai.com/index/introducing-canvas</link>
-      <description>Introducing canvas</description>
+      <description>&lt;p&gt;Introducing canvas&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-canvas</guid>
       <category>Product</category>
       <pubDate>Thu, 03 Oct 2024 10:00:00 +0000</pubDate>
@@ -1068,7 +1092,7 @@
     <item>
       <title>Introducing the Realtime API</title>
       <link>https://openai.com/index/introducing-the-realtime-api</link>
-      <description>Developers can now build fast speech-to-speech experiences into their applications</description>
+      <description>&lt;p&gt;Developers can now build fast speech-to-speech experiences into their applications&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-the-realtime-api</guid>
       <category>Product</category>
       <pubDate>Tue, 01 Oct 2024 10:05:00 +0000</pubDate>
@@ -1076,7 +1100,7 @@
     <item>
       <title>Introducing vision to the fine-tuning API</title>
       <link>https://openai.com/index/introducing-vision-to-the-fine-tuning-api</link>
-      <description>Developers can now fine-tune GPT-4o with images and text to improve vision capabilities</description>
+      <description>&lt;p&gt;Developers can now fine-tune GPT-4o with images and text to improve vision capabilities&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-vision-to-the-fine-tuning-api</guid>
       <category>Product</category>
       <pubDate>Tue, 01 Oct 2024 10:04:00 +0000</pubDate>
@@ -1084,7 +1108,7 @@
     <item>
       <title>Prompt Caching in the API</title>
       <link>https://openai.com/index/api-prompt-caching</link>
-      <description>Offering automatic discounts on inputs that the model has recently seen</description>
+      <description>&lt;p&gt;Offering automatic discounts on inputs that the model has recently seen&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/api-prompt-caching</guid>
       <category>Product</category>
       <pubDate>Tue, 01 Oct 2024 10:03:00 +0000</pubDate>
@@ -1092,7 +1116,7 @@
     <item>
       <title>Model Distillation in the API</title>
       <link>https://openai.com/index/api-model-distillation</link>
-      <description>Fine-tune a cost-efficient model with the outputs of a large frontier model–all on the OpenAI platform</description>
+      <description>&lt;p&gt;Fine-tune a cost-efficient model with the outputs of a large frontier model–all on the OpenAI platform&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/api-model-distillation</guid>
       <category>Product</category>
       <pubDate>Tue, 01 Oct 2024 10:02:00 +0000</pubDate>
@@ -1100,7 +1124,7 @@
     <item>
       <title>Upgrading the Moderation API with our new multimodal moderation model</title>
       <link>https://openai.com/index/upgrading-the-moderation-api-with-our-new-multimodal-moderation-model</link>
-      <description>We’re introducing a new model built on GPT-4o that is more accurate at detecting harmful text and images, enabling developers to build more robust moderation systems.</description>
+      <description>&lt;p&gt;We’re introducing a new model built on GPT-4o that is more accurate at detecting harmful text and images, enabling developers to build more robust moderation systems.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/upgrading-the-moderation-api-with-our-new-multimodal-moderation-model</guid>
       <category>Product</category>
       <pubDate>Thu, 26 Sep 2024 10:00:00 +0000</pubDate>
@@ -1124,7 +1148,7 @@
     <item>
       <title>Introducing Structured Outputs in the API</title>
       <link>https://openai.com/index/introducing-structured-outputs-in-the-api</link>
-      <description>We are introducing Structured Outputs in the API—model outputs now reliably adhere to developer-supplied JSON Schemas.</description>
+      <description>&lt;p&gt;We are introducing Structured Outputs in the API—model outputs now reliably adhere to developer-supplied JSON Schemas.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-structured-outputs-in-the-api</guid>
       <category>Product</category>
       <pubDate>Tue, 06 Aug 2024 10:00:00 +0000</pubDate>
@@ -1132,7 +1156,7 @@
     <item>
       <title>SearchGPT is a prototype of new AI search features</title>
       <link>https://openai.com/index/searchgpt-prototype</link>
-      <description>We’re testing SearchGPT, a temporary prototype of new search features that give you fast and timely answers with clear and relevant sources.</description>
+      <description>&lt;p&gt;We’re testing SearchGPT, a temporary prototype of new search features that give you fast and timely answers with clear and relevant sources.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/searchgpt-prototype</guid>
       <category>Product</category>
       <pubDate>Thu, 25 Jul 2024 00:00:00 +0000</pubDate>
@@ -1140,32 +1164,32 @@
     <item>
       <title>New compliance and administrative tools for ChatGPT Enterprise</title>
       <link>https://openai.com/index/new-tools-for-chatgpt-enterprise</link>
-      <description>Compliance API integrations, SCIM, and GPT controls to support compliance programs, data security, and user access at scale</description>
+      <description>&lt;p&gt;Compliance API integrations, SCIM, and GPT controls to support compliance programs, data security, and user access at scale&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/new-tools-for-chatgpt-enterprise</guid>
       <category>Product</category>
       <pubDate>Thu, 18 Jul 2024 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>OpenAI for Education</title>
-      <link>https://openai.com/index/introducing-chatgpt-edu</link>
-      <description>An affordable offering for universities to responsibly bring AI to campus.</description>
-      <guid isPermaLink="false">https://openai.com/index/introducing-chatgpt-edu</guid>
+      <title>Introducing OpenAI for Nonprofits</title>
+      <link>https://openai.com/index/introducing-openai-for-nonprofits</link>
+      <description>&lt;p&gt;We’re launching a new initiative to enhance the accessibility of our tools for nonprofit organizations, including discounted rates for ChatGPT Team and Enterprise.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/index/introducing-openai-for-nonprofits</guid>
       <category>Product</category>
       <pubDate>Thu, 30 May 2024 07:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Introducing OpenAI for Nonprofits</title>
-      <link>https://openai.com/index/introducing-openai-for-nonprofits</link>
-      <description>We’re launching a new initiative to enhance the accessibility of our tools for nonprofit organizations, including discounted rates for ChatGPT Team and Enterprise.</description>
-      <guid isPermaLink="false">https://openai.com/index/introducing-openai-for-nonprofits</guid>
+      <title>OpenAI for Education</title>
+      <link>https://openai.com/index/introducing-chatgpt-edu</link>
+      <description>&lt;p&gt;An affordable offering for universities to responsibly bring AI to campus.&lt;/p&gt;</description>
+      <guid isPermaLink="false">https://openai.com/index/introducing-chatgpt-edu</guid>
       <category>Product</category>
       <pubDate>Thu, 30 May 2024 07:00:00 +0000</pubDate>
     </item>
     <item>
       <title>How the voices for ChatGPT were chosen</title>
       <link>https://openai.com/index/how-the-voices-for-chatgpt-were-chosen</link>
-      <description>How the voices for ChatGPT were chosen
-We worked with industry-leading casting and directing professionals to narrow down over 400 submissions before selecting the 5 voices.</description>
+      <description>&lt;p&gt;How the voices for ChatGPT were chosen
+We worked with industry-leading casting and directing professionals to narrow down over 400 submissions before selecting the 5 voices.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/how-the-voices-for-chatgpt-were-chosen</guid>
       <category>Product</category>
       <pubDate>Sun, 19 May 2024 23:30:00 +0000</pubDate>
@@ -1173,8 +1197,8 @@ We worked with industry-leading casting and directing professionals to narrow do
     <item>
       <title>Improvements to data analysis in ChatGPT</title>
       <link>https://openai.com/index/improvements-to-data-analysis-in-chatgpt</link>
-      <description>Improvements to data analysis in ChatGPT
-Interact with tables and charts and add files directly from Google Drive and Microsoft OneDrive.</description>
+      <description>&lt;p&gt;Improvements to data analysis in ChatGPT
+Interact with tables and charts and add files directly from Google Drive and Microsoft OneDrive.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/improvements-to-data-analysis-in-chatgpt</guid>
       <category>Product</category>
       <pubDate>Thu, 16 May 2024 15:00:00 +0000</pubDate>
@@ -1182,8 +1206,8 @@ Interact with tables and charts and add files directly from Google Drive and Mic
     <item>
       <title>Introducing GPT-4o and more tools to ChatGPT free users</title>
       <link>https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free</link>
-      <description>Introducing GPT-4o and more tools to ChatGPT free users
-We are launching our newest flagship model and making more capabilities available for free in ChatGPT.</description>
+      <description>&lt;p&gt;Introducing GPT-4o and more tools to ChatGPT free users
+We are launching our newest flagship model and making more capabilities available for free in ChatGPT. &lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/gpt-4o-and-more-tools-to-chatgpt-free</guid>
       <category>Product</category>
       <pubDate>Mon, 13 May 2024 10:00:00 +0000</pubDate>
@@ -1191,7 +1215,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>GPT-4 API general availability and deprecation of older models in the Completions API</title>
       <link>https://openai.com/index/gpt-4-api-general-availability</link>
-      <description>GPT-3.5 Turbo, DALL·E and Whisper APIs are also generally available, and we are releasing a deprecation plan for older models of the Completions API, which will retire at the beginning of 2024.</description>
+      <description>&lt;p&gt;GPT-3.5 Turbo, DALL·E and Whisper APIs are also generally available, and we are releasing a deprecation plan for older models of the Completions API, which will retire at the beginning of 2024.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/gpt-4-api-general-availability</guid>
       <category>Product</category>
       <pubDate>Wed, 24 Apr 2024 00:00:00 +0000</pubDate>
@@ -1207,7 +1231,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>Introducing more enterprise-grade features for API customers</title>
       <link>https://openai.com/index/more-enterprise-grade-features-for-api-customers</link>
-      <description>Increasing enterprise support with more security features and controls, updates to our Assistants API, and tools to better manage costs.</description>
+      <description>&lt;p&gt;Increasing enterprise support with more security features and controls, updates to our Assistants API, and tools to better manage costs.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/more-enterprise-grade-features-for-api-customers</guid>
       <category>Product</category>
       <pubDate>Tue, 23 Apr 2024 00:00:00 +0000</pubDate>
@@ -1215,7 +1239,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>Introducing improvements to the fine-tuning API and expanding our custom models program</title>
       <link>https://openai.com/index/introducing-improvements-to-the-fine-tuning-api-and-expanding-our-custom-models-program</link>
-      <description>We’re adding new features to help developers have more control over fine-tuning and announcing new ways to build custom models with OpenAI.</description>
+      <description>&lt;p&gt;We’re adding new features to help developers have more control over fine-tuning and announcing new ways to build custom models with OpenAI.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-improvements-to-the-fine-tuning-api-and-expanding-our-custom-models-program</guid>
       <category>Product</category>
       <pubDate>Thu, 04 Apr 2024 00:00:00 +0000</pubDate>
@@ -1223,7 +1247,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>Start using ChatGPT instantly</title>
       <link>https://openai.com/index/start-using-chatgpt-instantly</link>
-      <description>We’re making it easier for people to experience the benefits of AI without needing to sign up</description>
+      <description>&lt;p&gt;We’re making it easier for people to experience the benefits of AI without needing to sign up&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/start-using-chatgpt-instantly</guid>
       <category>Product</category>
       <pubDate>Mon, 01 Apr 2024 00:00:00 +0000</pubDate>
@@ -1231,7 +1255,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>Navigating the challenges and opportunities of synthetic voices</title>
       <link>https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices</link>
-      <description>We’re sharing lessons from a small scale preview of Voice Engine, a model for creating custom voices.</description>
+      <description>&lt;p&gt;We’re sharing lessons from a small scale preview of Voice Engine, a model for creating custom voices.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/navigating-the-challenges-and-opportunities-of-synthetic-voices</guid>
       <category>Product</category>
       <pubDate>Fri, 29 Mar 2024 00:00:00 +0000</pubDate>
@@ -1239,7 +1263,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>Sora first impressions</title>
       <link>https://openai.com/index/sora-first-impressions</link>
-      <description>Since we introduced Sora to the world last month, we’ve been working with artists to learn how Sora might aid in their creative process.</description>
+      <description>&lt;p&gt;Since we introduced Sora to the world last month, we’ve been working with artists to learn how Sora might aid in their creative process.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/sora-first-impressions</guid>
       <category>Product</category>
       <pubDate>Mon, 25 Mar 2024 00:00:00 +0000</pubDate>
@@ -1247,7 +1271,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>Memory and new controls for ChatGPT</title>
       <link>https://openai.com/index/memory-and-new-controls-for-chatgpt</link>
-      <description>We’re testing the ability for ChatGPT to remember things you discuss to make future chats more helpful. You’re in control of ChatGPT’s memory.</description>
+      <description>&lt;p&gt;We’re testing the ability for ChatGPT to remember things you discuss to make future chats more helpful. You’re in control of ChatGPT’s memory.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/memory-and-new-controls-for-chatgpt</guid>
       <category>Product</category>
       <pubDate>Tue, 13 Feb 2024 00:00:00 +0000</pubDate>
@@ -1271,7 +1295,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>Introducing ChatGPT Team</title>
       <link>https://openai.com/index/introducing-chatgpt-team</link>
-      <description>We’re launching a new ChatGPT plan for teams of all sizes, which provides a secure, collaborative workspace to get the most out of ChatGPT at work.</description>
+      <description>&lt;p&gt;We’re launching a new ChatGPT plan for teams of all sizes, which provides a secure, collaborative workspace to get the most out of ChatGPT at work.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-chatgpt-team</guid>
       <category>Product</category>
       <pubDate>Wed, 10 Jan 2024 08:00:00 +0000</pubDate>
@@ -1279,7 +1303,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>New models and developer products announced at DevDay</title>
       <link>https://openai.com/index/new-models-and-developer-products-announced-at-devday</link>
-      <description>GPT-4 Turbo with 128K context and lower prices, the new Assistants API, GPT-4 Turbo with Vision, DALL·E 3 API, and more.</description>
+      <description>&lt;p&gt;GPT-4 Turbo with 128K context and lower prices, the new Assistants API, GPT-4 Turbo with Vision, DALL·E 3 API, and more.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/new-models-and-developer-products-announced-at-devday</guid>
       <category>Product</category>
       <pubDate>Mon, 06 Nov 2023 08:00:00 +0000</pubDate>
@@ -1287,7 +1311,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>Introducing GPTs</title>
       <link>https://openai.com/index/introducing-gpts</link>
-      <description>You can now create custom versions of ChatGPT that combine instructions, extra knowledge, and any combination of skills.</description>
+      <description>&lt;p&gt;You can now create custom versions of ChatGPT that combine instructions, extra knowledge, and any combination of skills.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-gpts</guid>
       <category>Product</category>
       <pubDate>Mon, 06 Nov 2023 08:00:00 +0000</pubDate>
@@ -1295,7 +1319,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>DALL·E 3 is now available in ChatGPT Plus and Enterprise</title>
       <link>https://openai.com/index/dall-e-3-is-now-available-in-chatgpt-plus-and-enterprise</link>
-      <description>We developed a safety mitigation stack to ready DALL·E 3 for wider release and are sharing updates on our provenance research.</description>
+      <description>&lt;p&gt;We developed a safety mitigation stack to ready DALL·E 3 for wider release and are sharing updates on our provenance research.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/dall-e-3-is-now-available-in-chatgpt-plus-and-enterprise</guid>
       <category>Product</category>
       <pubDate>Thu, 19 Oct 2023 07:00:00 +0000</pubDate>
@@ -1303,7 +1327,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>ChatGPT can now see, hear, and speak</title>
       <link>https://openai.com/index/chatgpt-can-now-see-hear-and-speak</link>
-      <description>ChatGPT can now see, hear, and speak</description>
+      <description>&lt;p&gt;We are beginning to roll out new voice and image capabilities in ChatGPT. They offer a new, more intuitive type of interface by allowing you to have a voice conversation or show ChatGPT what you’re talking about.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/chatgpt-can-now-see-hear-and-speak</guid>
       <category>Product</category>
       <pubDate>Mon, 25 Sep 2023 07:00:00 +0000</pubDate>
@@ -1311,7 +1335,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>OpenAI partners with Scale to provide support for enterprises fine-tuning models</title>
       <link>https://openai.com/index/openai-partners-with-scale-to-provide-support-for-enterprises-fine-tuning-models</link>
-      <description>OpenAI’s customers can leverage Scale’s AI expertise to customize our most advanced models.</description>
+      <description>&lt;p&gt;OpenAI’s customers can leverage Scale’s AI expertise to customize our most advanced models.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/openai-partners-with-scale-to-provide-support-for-enterprises-fine-tuning-models</guid>
       <category>Product</category>
       <pubDate>Thu, 24 Aug 2023 07:00:00 +0000</pubDate>
@@ -1319,7 +1343,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>Custom instructions for ChatGPT</title>
       <link>https://openai.com/index/custom-instructions-for-chatgpt</link>
-      <description>We’re rolling out custom instructions to give you more control over how ChatGPT responds. Set your preferences, and ChatGPT will keep them in mind for all future conversations.</description>
+      <description>&lt;p&gt;We’re rolling out custom instructions to give you more control over how ChatGPT responds. Set your preferences, and ChatGPT will keep them in mind for all future conversations.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/custom-instructions-for-chatgpt</guid>
       <category>Product</category>
       <pubDate>Thu, 20 Jul 2023 07:00:00 +0000</pubDate>
@@ -1327,7 +1351,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>Function calling and other API updates</title>
       <link>https://openai.com/index/function-calling-and-other-api-updates</link>
-      <description>We’re announcing updates including more steerable API models, function calling capabilities, longer context, and lower prices.</description>
+      <description>&lt;p&gt;We’re announcing updates including more steerable API models, function calling capabilities, longer context, and lower prices.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/function-calling-and-other-api-updates</guid>
       <category>Product</category>
       <pubDate>Tue, 13 Jun 2023 07:00:00 +0000</pubDate>
@@ -1335,7 +1359,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>Introducing the ChatGPT app for iOS</title>
       <link>https://openai.com/index/introducing-the-chatgpt-app-for-ios</link>
-      <description>The ChatGPT app syncs your conversations, supports voice input, and brings our latest model improvements to your fingertips.</description>
+      <description>&lt;p&gt;The ChatGPT app syncs your conversations, supports voice input, and brings our latest model improvements to your fingertips.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-the-chatgpt-app-for-ios</guid>
       <category>Product</category>
       <pubDate>Thu, 18 May 2023 07:00:00 +0000</pubDate>
@@ -1343,7 +1367,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>New ways to manage your data in ChatGPT</title>
       <link>https://openai.com/index/new-ways-to-manage-your-data-in-chatgpt</link>
-      <description>ChatGPT users can now turn off chat history, allowing you to choose which conversations can be used to train our models.</description>
+      <description>&lt;p&gt;ChatGPT users can now turn off chat history, allowing you to choose which conversations can be used to train our models.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/new-ways-to-manage-your-data-in-chatgpt</guid>
       <category>Product</category>
       <pubDate>Tue, 25 Apr 2023 07:00:00 +0000</pubDate>
@@ -1351,7 +1375,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>ChatGPT plugins</title>
       <link>https://openai.com/index/chatgpt-plugins</link>
-      <description>We’ve implemented initial support for plugins in ChatGPT. Plugins are tools designed specifically for language models with safety as a core principle, and help ChatGPT access up-to-date information, run computations, or use third-party services.</description>
+      <description>&lt;p&gt;We’ve implemented initial support for plugins in ChatGPT. Plugins are tools designed specifically for language models with safety as a core principle, and help ChatGPT access up-to-date information, run computations, or use third-party services.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/chatgpt-plugins</guid>
       <category>Product</category>
       <pubDate>Thu, 23 Mar 2023 07:00:00 +0000</pubDate>
@@ -1359,7 +1383,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>Introducing ChatGPT Plus</title>
       <link>https://openai.com/index/chatgpt-plus</link>
-      <description>We’re launching a pilot subscription plan for ChatGPT, a conversational AI that can chat with you, answer follow-up questions, and challenge incorrect assumptions.</description>
+      <description>&lt;p&gt;We’re launching a pilot subscription plan for ChatGPT, a conversational AI that can chat with you, answer follow-up questions, and challenge incorrect assumptions.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/chatgpt-plus</guid>
       <category>Product</category>
       <pubDate>Wed, 01 Feb 2023 08:00:00 +0000</pubDate>
@@ -1367,7 +1391,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>New AI classifier for indicating AI-written text</title>
       <link>https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text</link>
-      <description>We’re launching a classifier trained to distinguish between AI-written and human-written text.</description>
+      <description>&lt;p&gt;We’re launching a classifier trained to distinguish between AI-written and human-written text.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text</guid>
       <category>Product</category>
       <pubDate>Tue, 31 Jan 2023 08:00:00 +0000</pubDate>
@@ -1375,7 +1399,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>New and improved embedding model</title>
       <link>https://openai.com/index/new-and-improved-embedding-model</link>
-      <description>We are excited to announce a new embedding model which is significantly more capable, cost effective, and simpler to use.</description>
+      <description>&lt;p&gt;We are excited to announce a new embedding model which is significantly more capable, cost effective, and simpler to use.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/new-and-improved-embedding-model</guid>
       <category>Product</category>
       <pubDate>Thu, 15 Dec 2022 08:00:00 +0000</pubDate>
@@ -1383,7 +1407,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>Introducing ChatGPT</title>
       <link>https://openai.com/index/chatgpt</link>
-      <description>We’ve trained a model called ChatGPT which interacts in a conversational way. The dialogue format makes it possible for ChatGPT to answer followup questions, admit its mistakes, challenge incorrect premises, and reject inappropriate requests.</description>
+      <description>&lt;p&gt;We’ve trained a model called ChatGPT which interacts in a conversational way. The dialogue format makes it possible for ChatGPT to answer followup questions, admit its mistakes, challenge incorrect premises, and reject inappropriate requests.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/chatgpt</guid>
       <category>Product</category>
       <pubDate>Wed, 30 Nov 2022 08:00:00 +0000</pubDate>
@@ -1391,7 +1415,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>DALL·E API now available in public beta</title>
       <link>https://openai.com/index/dall-e-api-now-available-in-public-beta</link>
-      <description>Starting today, developers can begin building apps with the DALL·E API.</description>
+      <description>&lt;p&gt;Starting today, developers can begin building apps with the DALL·E API.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/dall-e-api-now-available-in-public-beta</guid>
       <category>Product</category>
       <pubDate>Thu, 03 Nov 2022 07:00:00 +0000</pubDate>
@@ -1399,7 +1423,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>DALL·E now available without waitlist</title>
       <link>https://openai.com/index/dall-e-now-available-without-waitlist</link>
-      <description>New users can start creating straight away. Lessons learned from deployment and improvements to our safety systems make wider availability possible.</description>
+      <description>&lt;p&gt;New users can start creating straight away. Lessons learned from deployment and improvements to our safety systems make wider availability possible.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/dall-e-now-available-without-waitlist</guid>
       <category>Product</category>
       <pubDate>Wed, 28 Sep 2022 07:00:00 +0000</pubDate>
@@ -1407,7 +1431,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>DALL·E: Introducing outpainting</title>
       <link>https://openai.com/index/dall-e-introducing-outpainting</link>
-      <description>Extend creativity and tell a bigger story with DALL·E images of any size.</description>
+      <description>&lt;p&gt;Extend creativity and tell a bigger story with DALL·E images of any size.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/dall-e-introducing-outpainting</guid>
       <category>Product</category>
       <pubDate>Wed, 31 Aug 2022 07:00:00 +0000</pubDate>
@@ -1415,7 +1439,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>New and improved content moderation tooling</title>
       <link>https://openai.com/index/new-and-improved-content-moderation-tooling</link>
-      <description>We are introducing a new and improved content moderation tool. The Moderation endpoint improves upon our previous content filter, and is available for free today to OpenAI API developers.</description>
+      <description>&lt;p&gt;We are introducing a new and improved content moderation tool. The Moderation endpoint improves upon our previous content filter, and is available for free today to OpenAI API developers.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/new-and-improved-content-moderation-tooling</guid>
       <category>Product</category>
       <pubDate>Wed, 10 Aug 2022 07:00:00 +0000</pubDate>
@@ -1423,7 +1447,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>DALL·E now available in beta</title>
       <link>https://openai.com/index/dall-e-now-available-in-beta</link>
-      <description>We’ll invite 1 million people from our waitlist over the coming weeks. Users can create with DALL·E using free credits that refill every month, and buy additional credits in 115-generation increments for $15.</description>
+      <description>&lt;p&gt;We’ll invite 1 million people from our waitlist over the coming weeks. Users can create with DALL·E using free credits that refill every month, and buy additional credits in 115-generation increments for $15.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/dall-e-now-available-in-beta</guid>
       <category>Product</category>
       <pubDate>Wed, 20 Jul 2022 07:00:00 +0000</pubDate>
@@ -1431,7 +1455,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>Reducing bias and improving safety in DALL·E 2</title>
       <link>https://openai.com/index/reducing-bias-and-improving-safety-in-dall-e-2</link>
-      <description>Today, we are implementing a new technique so that DALL·E generates images of people that more accurately reflect the diversity of the world’s population.</description>
+      <description>&lt;p&gt;Today, we are implementing a new technique so that DALL·E generates images of people that more accurately reflect the diversity of the world’s population.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/reducing-bias-and-improving-safety-in-dall-e-2</guid>
       <category>Product</category>
       <pubDate>Mon, 18 Jul 2022 07:00:00 +0000</pubDate>
@@ -1439,7 +1463,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>Powering next generation applications with OpenAI Codex</title>
       <link>https://openai.com/index/codex-apps</link>
-      <description>Codex is now powering 70 different applications across a variety of use cases through the OpenAI API.</description>
+      <description>&lt;p&gt;Codex is now powering 70 different applications across a variety of use cases through the OpenAI API.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/codex-apps</guid>
       <category>Product</category>
       <pubDate>Tue, 24 May 2022 07:00:00 +0000</pubDate>
@@ -1447,7 +1471,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>DALL·E 2 research preview update</title>
       <link>https://openai.com/index/dall-e-2-update</link>
-      <description>Early users have created over 3 million images to date and helped us improve our safety processes. We’re excited to begin adding up to 1,000 new users from our waitlist each week.</description>
+      <description>&lt;p&gt;Early users have created over 3 million images to date and helped us improve our safety processes. We’re excited to begin adding up to 1,000 new users from our waitlist each week. &lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/dall-e-2-update</guid>
       <category>Product</category>
       <pubDate>Wed, 18 May 2022 07:00:00 +0000</pubDate>
@@ -1455,7 +1479,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>New GPT-3 capabilities: Edit &amp; insert</title>
       <link>https://openai.com/index/gpt-3-edit-insert</link>
-      <description>We’ve released new versions of GPT-3 and Codex which can edit or insert content into existing text, rather than just completing existing text.</description>
+      <description>&lt;p&gt;We’ve released new versions of GPT-3 and Codex which can edit or insert content into existing text, rather than just completing existing text.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/gpt-3-edit-insert</guid>
       <category>Product</category>
       <pubDate>Tue, 15 Mar 2022 07:00:00 +0000</pubDate>
@@ -1463,7 +1487,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>Introducing text and code embeddings</title>
       <link>https://openai.com/index/introducing-text-and-code-embeddings</link>
-      <description>We are introducing embeddings, a new endpoint in the OpenAI API that makes it easy to perform natural language and code tasks like semantic search, clustering, topic modeling, and classification.</description>
+      <description>&lt;p&gt;We are introducing embeddings, a new endpoint in the OpenAI API that makes it easy to perform natural language and code tasks like semantic search, clustering, topic modeling, and classification.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/introducing-text-and-code-embeddings</guid>
       <category>Product</category>
       <pubDate>Tue, 25 Jan 2022 08:00:00 +0000</pubDate>
@@ -1471,7 +1495,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>Customizing GPT-3 for your application</title>
       <link>https://openai.com/index/customizing-gpt-3</link>
-      <description>Fine-tune with a single command.</description>
+      <description>&lt;p&gt;Fine-tune with a single command.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/customizing-gpt-3</guid>
       <category>Product</category>
       <pubDate>Tue, 14 Dec 2021 08:00:00 +0000</pubDate>
@@ -1479,7 +1503,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>OpenAI’s API now available with no waitlist</title>
       <link>https://openai.com/index/api-no-waitlist</link>
-      <description>Wider availability made possible by safety progress.</description>
+      <description>&lt;p&gt;Wider availability made possible by safety progress.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/api-no-waitlist</guid>
       <category>Product</category>
       <pubDate>Thu, 18 Nov 2021 08:00:00 +0000</pubDate>
@@ -1487,7 +1511,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>OpenAI Codex</title>
       <link>https://openai.com/index/openai-codex</link>
-      <description>We’ve created an improved version of OpenAI Codex, our AI system that translates natural language to code, and we are releasing it through our API in private beta starting today.</description>
+      <description>&lt;p&gt;We’ve created an improved version of OpenAI Codex, our AI system that translates natural language to code, and we are releasing it through our API in private beta starting today.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/openai-codex</guid>
       <category>Product</category>
       <pubDate>Tue, 10 Aug 2021 07:00:00 +0000</pubDate>
@@ -1495,7 +1519,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>GPT-3 powers the next generation of apps</title>
       <link>https://openai.com/index/gpt-3-apps</link>
-      <description>Over 300 applications are delivering GPT-3–powered search, conversation, text completion, and other advanced AI features through our API.</description>
+      <description>&lt;p&gt;Over 300 applications are delivering GPT-3–powered search, conversation, text completion, and other advanced AI features through our API.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/gpt-3-apps</guid>
       <category>Product</category>
       <pubDate>Thu, 25 Mar 2021 07:00:00 +0000</pubDate>
@@ -1503,7 +1527,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>OpenAI licenses GPT-3 technology to Microsoft</title>
       <link>https://openai.com/index/openai-licenses-gpt-3-technology-to-microsoft</link>
-      <description>OpenAI has agreed to license GPT-3 to Microsoft for their own products and services.</description>
+      <description>&lt;p&gt;OpenAI has agreed to license GPT-3 to Microsoft for their own products and services.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/openai-licenses-gpt-3-technology-to-microsoft</guid>
       <category>Product</category>
       <pubDate>Tue, 22 Sep 2020 07:00:00 +0000</pubDate>
@@ -1511,7 +1535,7 @@ We are launching our newest flagship model and making more capabilities availabl
     <item>
       <title>OpenAI API</title>
       <link>https://openai.com/index/openai-api</link>
-      <description>We’re releasing an API for accessing new AI models developed by OpenAI.</description>
+      <description>&lt;p&gt;We’re releasing an API for accessing new AI models developed by OpenAI.&lt;/p&gt;</description>
       <guid isPermaLink="false">https://openai.com/index/openai-api</guid>
       <category>Product</category>
       <pubDate>Thu, 11 Jun 2020 07:00:00 +0000</pubDate>

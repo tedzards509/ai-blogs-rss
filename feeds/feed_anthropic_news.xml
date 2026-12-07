@@ -13,7 +13,47 @@
       <link>https://www.anthropic.com/news</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:30:47 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 17:14:40 +0000</lastBuildDate>
+    <item>
+      <title>Expanding our safeguards on AI research</title>
+      <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
+      <description>Expanding our safeguards on AI research</description>
+      <guid isPermaLink="false">https://www.anthropic.com/news/expanding-safeguards-ai-research</guid>
+      <category>Safeguards</category>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Advancing the Model Hardware Standard with Arm</title>
+      <link>https://www.anthropic.com/news/model-hardware-standard-arm</link>
+      <description>Advancing the Model Hardware Standard with Arm</description>
+      <guid isPermaLink="false">https://www.anthropic.com/news/model-hardware-standard-arm</guid>
+      <category>Announcements</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Policy principles for embedding independent evaluators in frontier AI companies</title>
+      <link>https://www.anthropic.com/news/policy-principles-embedded-evaluators</link>
+      <description>Policy principles for embedding independent evaluators in frontier AI companies</description>
+      <guid isPermaLink="false">https://www.anthropic.com/news/policy-principles-embedded-evaluators</guid>
+      <category>Policy</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine</title>
+      <link>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</link>
+      <description>Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine</description>
+      <guid isPermaLink="false">https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</guid>
+      <category>Security</category>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</title>
+      <link>https://www.anthropic.com/news/risk-report-updates</link>
+      <description>Updating the alignment and AI R&amp;D risk assessments from our August Risk Report</description>
+      <guid isPermaLink="false">https://www.anthropic.com/news/risk-report-updates</guid>
+      <category>Announcements</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Joint statement from Anthropic and OpenAI on recent advances in cryptography</title>
       <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
