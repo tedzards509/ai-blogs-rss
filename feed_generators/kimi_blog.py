@@ -6,6 +6,7 @@ more"/pagination control on the page. No Selenium required.
 """
 
 import sys
+from urllib.parse import parse_qs, urlparse
 
 from bs4 import BeautifulSoup
 from feed_generators.util.utils import (
@@ -26,12 +27,27 @@ FEED_NAME = "kimi"
 BLOG_URL = "https://www.kimi.com/blog/"
 
 
+def unwrap_image_proxy(src: str) -> str:
+    """Return the original image URL from Kimi's ``/landing-ui/image?url=...`` proxy.
+
+    Unwrapping keeps thumbnail URLs stable regardless of the proxy's
+    width/quality params. Non-proxied URLs are returned as absolute URLs.
+    """
+    parsed = urlparse(src)
+    if parsed.path.endswith("/landing-ui/image"):
+        original = parse_qs(parsed.query).get("url")
+        if original:
+            return original[0]
+    return absolute_url(src, "https://www.kimi.com")
+
+
 def parse_articles(html: str) -> list[dict]:
     """Extract articles from the blog page.
 
     Each post (both the featured hero card and the grid cards) is a
-    ``div.menu-card`` wrapping an ``<a href="/blog/...">``, an
-    ``h4.card-title``, and a ``p.card-date`` (format "YYYY/MM/DD"). The
+    ``div.menu-card`` wrapping an ``<a href="/en/blog/...">``, a
+    ``.card-title`` heading (currently ``<h2>``), and a ``p.card-date``
+    (format "YYYY-MM-DD"). The
     hero card is duplicated for desktop/mobile layouts, so dedupe by link.
     """
     soup = BeautifulSoup(html, "html.parser")
@@ -51,7 +67,7 @@ def parse_articles(html: str) -> list[dict]:
         if link in seen_links:
             continue
 
-        title_elem = card.find("h4")
+        title_elem = card.select_one(".card-title") or card.find(["h2", "h3", "h4"])
         if not title_elem:
             continue
         title = title_elem.get_text(strip=True)
@@ -67,7 +83,7 @@ def parse_articles(html: str) -> list[dict]:
             date = stable_fallback_date(link)
 
         img_elem = card.find("img")
-        thumbnail = absolute_url(img_elem["src"], "https://www.kimi.com") if img_elem and img_elem.get("src") else None
+        thumbnail = unwrap_image_proxy(img_elem["src"]) if img_elem and img_elem.get("src") else None
 
         articles.append(
             {

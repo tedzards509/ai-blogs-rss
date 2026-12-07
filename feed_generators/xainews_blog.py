@@ -1,4 +1,3 @@
-import re
 import sys
 
 from bs4 import BeautifulSoup
@@ -59,105 +58,106 @@ def fetch_news_content(url=BLOG_URL):
             driver.quit()
 
 
-MONTH_NAMES = [
-    "January",
-    "February",
-    "March",
-    "April",
-    "May",
-    "June",
-    "July",
-    "August",
-    "September",
-    "October",
-    "November",
-    "December",
-]
+def find_card(anchor):
+    """Return the element holding a post's metadata for a given news link.
+
+    "Previous posts" rows are a single <a> wrapping category, <time> and
+    title. Featured/grid cards are an <article>/<li> where the <a> is only a
+    "Read post" button and the heading/<time> are siblings of it.
+    """
+    if anchor.find("time"):
+        return anchor
+    for parent in anchor.parents:
+        if parent.name in ("article", "li"):
+            return parent if parent.find("time") else None
+        if parent.name in ("ul", "ol", "main", "body"):
+            return None
+    return None
 
 
-DATE_RE = re.compile(r"^[A-Za-z]+\.? \d{1,2},? \d{4}$")
+def extract_title(card, anchor):
+    """Featured/grid cards carry an <h2>; list rows have a plain title <span>."""
+    heading = card.find(["h1", "h2", "h3", "h4"])
+    if heading:
+        return heading.get_text(" ", strip=True)
+    for span in anchor.find_all("span", recursive=False):
+        if span.find("time") or span.get("aria-hidden") == "true":
+            continue
+        text = span.get_text(" ", strip=True)
+        if text:
+            return text
+    return None
 
 
-def looks_like_date(text):
-    """Check if text looks like a "Month Day, Year" date string."""
-    return bool(DATE_RE.match(text))
+def extract_category(time_elem):
+    """The category label ("Product", "Company", ...) sits just before the <time>."""
+    node = time_elem
+    while node is not None and node.name not in ("a", "li", "article"):
+        prev = node.find_previous_sibling()
+        if prev is not None:
+            text = prev.get_text(strip=True)
+            if text:
+                return text
+        node = node.parent
+    return "News"
 
 
 def extract_articles(soup):
     """Extract article information from the parsed HTML.
 
-    Each news item is an <a href="/news/..."> card. The featured card at the
-    top has an <h1> (desktop) and duplicate <h2> (mobile); regular grid cards
-    use <h3>. The publish date sits in a sibling <div> right above the title;
-    only the featured card has a <p> description.
+    Each post links to /news/<slug>. The release timeline links (data-track
+    "news.timeline.*") duplicate real posts with model-name titles and
+    month-only dates, so they're skipped.
     """
     articles = []
     seen_links = set()
 
     cards = soup.select('a[href*="/news/"]')
-    logger.info(f"Found {len(cards)} potential article cards")
+    logger.info(f"Found {len(cards)} potential article links")
 
-    for card in cards:
+    for anchor in cards:
         try:
-            href = card.get("href", "")
-            if not href:
+            if anchor.get("data-track", "").startswith("news.timeline"):
                 continue
 
-            # Build full URL
+            href = anchor.get("href", "")
             link = absolute_url(href, "https://x.ai")
-
-            # Skip the main news page link
-            if link.rstrip("/").endswith("/news"):
+            if not href or link.rstrip("/").endswith("/news") or link in seen_links:
                 continue
 
-            # Skip duplicates
-            if link in seen_links:
+            card = find_card(anchor)
+            if card is None:
+                logger.debug(f"Could not locate card for link: {link}")
                 continue
 
-            # Extract title - featured card uses h1/h2, grid cards use h3
-            title_elem = card.find("h1") or card.find("h2") or card.find("h3")
-            if not title_elem:
+            title = extract_title(card, anchor)
+            if not title or len(title) < 2:
                 logger.debug(f"Could not extract title for link: {link}")
-                continue
-
-            title = title_elem.text.strip()
-            if len(title) < 2:
                 continue
 
             seen_links.add(link)
 
-            # Extract description (only present on the featured card)
-            description_elem = card.find("p")
-            description = description_elem.text.strip() if description_elem else title
+            time_elem = card.find("time")
+            date_text = time_elem.get("datetime") or time_elem.get_text(strip=True)
+            date = parse_date(date_text, fallback_id=link) if date_text else stable_fallback_date(link)
 
-            # Extract date - look for a leaf div whose text looks like a date
-            date = None
-            for div in card.find_all("div"):
-                if div.find("div"):
-                    continue
-                text = div.text.strip()
-                if looks_like_date(text):
-                    date = parse_date(text, fallback_id=link)
+            # /api/art/... images are generated decorative patterns, not covers
+            thumbnail = None
+            for img in card.find_all("img", src=True):
+                if not img["src"].startswith("/api/art/"):
+                    thumbnail = absolute_url(img["src"], "https://x.ai")
                     break
 
-            # Fallback: use stable date
-            if not date:
-                logger.warning(f"Could not extract date for article: {title}")
-                date = stable_fallback_date(link)
-
-            img_elem = card.find("img")
-            thumbnail = absolute_url(img_elem["src"], "https://x.ai") if img_elem and img_elem.get("src") else None
-
-            article = {
-                "title": title,
-                "link": link,
-                "date": date,
-                "category": "News",
-                "description": description,
-                "thumbnail": thumbnail,
-            }
-
-            articles.append(article)
+            articles.append(
+                {
+                    "title": title,
+                    "link": link,
+                    "date": date,
+                    "category": extract_category(time_elem),
+                    "description": title,
+                    "thumbnail": thumbnail,
+                }
+            )
             logger.debug(f"Extracted article: {title} ({date})")
 
         except Exception as e:
@@ -232,8 +232,10 @@ def main(full_reset=False):
         # Parse articles from HTML
         new_articles = parse_news_html(html_content)
 
-        if not new_articles and not cached_articles:
-            logger.warning("No articles found!")
+        if not new_articles:
+            # The news page always lists posts, so zero parsed means the markup
+            # changed -- fail loudly instead of silently re-serving the cache.
+            logger.error("No articles parsed from the news page. Check the HTML structure.")
             return False
 
         # Merge with cache or use fresh articles
